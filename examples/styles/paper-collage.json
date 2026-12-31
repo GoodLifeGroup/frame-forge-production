@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "style": "paper-collage",
+  "name": "Paper collage",
+  "format": "wide",
+  "fps": 24,
+  "frames": 60,
+  "seed": 60,
+  "caption": false
+}

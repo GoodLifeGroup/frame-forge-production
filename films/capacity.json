@@ -1,0 +1,91 @@
+{
+  "name": "One slot left",
+  "series": "Field test   /   Synthetic data",
+  "fps": 30,
+  "seed": 25,
+  "theme": "press",
+  "shots": [
+    {
+      "mode": "bars",
+      "sec": 5,
+      "tag": "100 cases per group",
+      "title": [
+        "Two extra",
+        "jobs?"
+      ],
+      "note": "The trial has seven potential jobs against five in the comparison group.",
+      "fx": "tick",
+      "rows": [
+        [
+          "Comparison",
+          5
+        ],
+        [
+          "Trial demand",
+          7
+        ]
+      ],
+      "select": 1
+    },
+    {
+      "mode": "tiles",
+      "sec": 5,
+      "tag": "Illustrative economics",
+      "title": [
+        "A $500 test."
+      ],
+      "note": "Each additional job contributes $400 after direct costs. Two would leave $300.",
+      "fx": "brush",
+      "rows": [
+        [
+          "Review time",
+          "$300"
+        ],
+        [
+          "Other costs",
+          "$200"
+        ],
+        [
+          "Two jobs",
+          "$800 contribution"
+        ]
+      ],
+      "select": 2
+    },
+    {
+      "mode": "bars",
+      "sec": 5,
+      "tag": "Capacity constraint",
+      "title": [
+        "Only one",
+        "slot is open."
+      ],
+      "note": "One extra job contributes $400. Subtract $500 and the test loses $100.",
+      "fx": "thud",
+      "rows": [
+        [
+          "Needed to break even",
+          2
+        ],
+        [
+          "Spare slots",
+          1
+        ]
+      ],
+      "select": 1,
+      "theme": "pine"
+    },
+    {
+      "mode": "type",
+      "sec": 4,
+      "tag": "Before a trial",
+      "title": [
+        "Count the",
+        "spare slots."
+      ],
+      "note": "With these assumptions, you need two extra jobs to recover the cost.",
+      "fx": "none",
+      "word": "02"
+    }
+  ]
+}

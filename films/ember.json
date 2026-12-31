@@ -1,0 +1,97 @@
+{
+  "name": "Borrowed Light",
+  "series": "Frame Forge",
+  "theme": "vault",
+  "seed": 512,
+  "fps": 30,
+  "shots": [
+    {
+      "mode": "alpine",
+      "beat": "fall",
+      "sec": 3,
+      "fx": "brush",
+      "title": [
+        "The last car"
+      ],
+      "tag": "fall",
+      "note": "A streak crosses the cable and falls into the valley."
+    },
+    {
+      "mode": "alpine",
+      "beat": "wake",
+      "sec": 2.6,
+      "fx": "brush",
+      "title": [
+        "A flash in the pines"
+      ],
+      "tag": "wake",
+      "note": "Ears first, then eyes."
+    },
+    {
+      "mode": "alpine",
+      "beat": "chase",
+      "sec": 3.6,
+      "fx": "brush",
+      "title": [
+        "Powder"
+      ],
+      "tag": "chase",
+      "note": "A fox gives chase. The light keeps skipping out of reach."
+    },
+    {
+      "mode": "alpine",
+      "beat": "vault",
+      "sec": 1.8,
+      "fx": "brush",
+      "title": [
+        "The leap"
+      ],
+      "tag": "vault",
+      "note": "For a moment they fly together."
+    },
+    {
+      "mode": "alpine",
+      "beat": "lost",
+      "sec": 2.7,
+      "fx": "brush",
+      "title": [
+        "Out of breath"
+      ],
+      "tag": "lost",
+      "note": "Two fading bounces and a pause."
+    },
+    {
+      "mode": "alpine",
+      "beat": "touch",
+      "sec": 4,
+      "fx": "brush",
+      "title": [
+        "A little help"
+      ],
+      "tag": "touch",
+      "note": "One cautious touch sends the light up."
+    },
+    {
+      "mode": "alpine",
+      "beat": "rise",
+      "sec": 2.4,
+      "fx": "brush",
+      "title": [
+        "Lift"
+      ],
+      "tag": "rise",
+      "note": "It climbs towards the northern lights."
+    },
+    {
+      "mode": "alpine",
+      "beat": "return",
+      "sec": 4.9,
+      "fx": "brush",
+      "title": [
+        "A friend in the sky"
+      ],
+      "tag": "return",
+      "note": "The fox watches a familiar outline take shape."
+    }
+  ]
+}

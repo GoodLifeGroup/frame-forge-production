@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Local checks · Frame Forge</title><link rel="stylesheet" href="studio.css"></head>
+<body><header><b>FRAME FORGE / LOCAL CHECKS</b><a style="color:inherit" href="index.html">Studio</a></header>
+<main><section><h1>Test this browser</h1>
+<p>Uses your local Canvas engine, actual fonts and JPEG encoder. No upload. Allow several seconds.</p>
+<div class="bar"><button id="go" class="fill">Run checks</button><button hidden id="get">Save report</button><button hidden id="movie">Save 2s test AVI</button></div>
+<p id="status" aria-live="polite"></p><canvas style="max-width:100%" id="test"></canvas></section>
+<aside><h1>What passes</h1><p>Three sample frames per shot in all four formats, no renderer warnings, matching pixels after a seek and a non-flat image. A two-second AVI is built from real JPEG frames. Play the movie separately to verify decoding and sound.</p>
+<pre style="white-space:pre-wrap;overflow-wrap:anywhere" id="report"></pre></aside></main>
+<script src="catalog.js"></script><script src="engine.js"></script><script src="avi.js"></script><script src="check.js"></script></body></html>

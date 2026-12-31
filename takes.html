@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compare takes · Frame Forge</title><link rel="stylesheet" href="studio.css">
+<style>main{display:block}a{color:#c4f18f}h1{font-size:clamp(24px,3vw,48px);line-height:1.1}
+.duet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}figure{margin:0}
+canvas{object-fit:contain;width:100%;height:clamp(186px,32vw,56vh);display:block;background:#07090e}
+.bar{margin:15px 0}figcaption{margin:6px 0;overflow-wrap:anywhere}textarea{height:5em;width:100%}
+#notice{color:#ffd39e;min-height:1.5em}select{max-width:min(100%,300px)}
+@media(max-width:670px){.duet{grid-template-columns:1fr;gap:6px}canvas{height:31vh}header{font-size:12px}}
+</style></head><body>
+<header><b>FRAME FORGE <span>/</span> TAKES</b><a href="index.html">Open studio</a></header>
+<main><h1>What changes the shot?</h1>
+<p class="hint">Keep A fixed and change one variable in B. Or open two local project files. A controls the playhead. Silent previews.</p>
+<div class="bar">
+<label>Set <select id="source"></select></label>
+<label class="file">Open A<input type="file" accept=".json" id="openA"></label>
+<label class="file">Open B<input type="file" accept=".json" id="openB"></label>
+<label>Compare <select id="axis"><option value="light">Light</option><option value="weather">Weather</option><option value="wind">Wind</option><option value="rig">Camera</option><option value="same">Identical</option><option value="custom" disabled>Local B</option></select></label>
+<label>Format <select id="shape"><option value="wide">16 × 9</option><option value="tall">9 × 16</option><option value="square">1 × 1</option><option value="feed">4 × 5</option></select></label>
+<label>Match <select id="sync"><option value="clock">Elapsed time</option><option value="phase">Relative progress</option></select></label>
+</div>
+<div class="duet"><figure><figcaption id="labelA"></figcaption><canvas aria-labelledby="labelA" id="a"></canvas></figure>
+<figure><figcaption id="labelB"></figcaption><canvas aria-labelledby="labelB" id="b"></canvas></figure></div>
+<div class="bar"><button id="play" class="fill">Play pair</button><button id="back" aria-label="Previous frame">−1</button><button id="next" aria-label="Next frame">+1</button>
+<input id="seek" min="0" value="0" type="range" aria-label="A frame"><output id="clock"></output></div>
+<div id="jumps" class="bar"></div><div id="notice" role="status"></div>
+<label>Decision <select id="pick"><option>Undecided</option><option>Keep A</option><option>Keep B</option><option>Revise both</option></select></label>
+<label><textarea id="notes" placeholder="Where did your eye go first? Record a frame, a reason and a fix." maxlength="3000"></textarea></label>
+<div class="bar"><button id="proof">Five paired stills · PNG</button><button id="saveB">Save B project</button><button id="receipt" class="fill">Download review</button><label class="file">Restore review<input type="file" accept=".json" id="restore"></label></div>
+<p class="hint">A review saves both projects, frame numbers, decision and notes. Export before changing the pair. Standard takes use Last car home. Other films accept a second JSON project. Time matching stops at the shorter duration. Relative progress stretches both edits between their endpoints.</p>
+</main><script src="engine.js"></script><script src="catalog.js"></script><script src="takes-core.js"></script><script src="takes.js"></script></body></html>

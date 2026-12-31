@@ -1,0 +1,75 @@
+{
+  "name": "A three-pass film review",
+  "theme": "press",
+  "seed": 318,
+  "series": "Field notes / 07",
+  "fps": 30,
+  "shots": [
+    {
+      "mode": "tiles",
+      "tag": "Pass one",
+      "title": [
+        "Mute the",
+        "sound."
+      ],
+      "note": "Point to the subject of the first frame.",
+      "sec": 4,
+      "fx": "thud",
+      "rows": [
+        [
+          "Hide",
+          "Player controls"
+        ],
+        [
+          "Check",
+          "Focal point"
+        ]
+      ],
+      "select": 1
+    },
+    {
+      "mode": "tiles",
+      "tag": "Pass two",
+      "title": [
+        "Close your",
+        "eyes."
+      ],
+      "note": "Listen for the verb that should land on the cut.",
+      "sec": 4,
+      "fx": "brush",
+      "rows": [
+        [
+          "Listen",
+          "Stress"
+        ],
+        [
+          "Mark",
+          "Frame number"
+        ]
+      ],
+      "select": 1
+    },
+    {
+      "mode": "tiles",
+      "tag": "Pass three",
+      "title": [
+        "Watch it",
+        "small."
+      ],
+      "note": "Check the final line on a phone at normal distance.",
+      "sec": 4,
+      "fx": "tick",
+      "rows": [
+        [
+          "Inspect",
+          "Caption edges"
+        ],
+        [
+          "Check",
+          "Reading time"
+        ]
+      ],
+      "select": 1
+    }
+  ]
+}

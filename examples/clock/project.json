@@ -1,0 +1,33 @@
+{
+  "name": "Clock test",
+  "series": "Synthetic alignment",
+  "fps": 30,
+  "seed": 88,
+  "theme": "pine",
+  "shots": [
+    {
+      "tag": "Frame test",
+      "mode": "type",
+      "word": "GO",
+      "title": [
+        "Ready?"
+      ],
+      "note": "The same word opens both shots.",
+      "voice": "Go once.",
+      "sec": 2,
+      "fx": "tick"
+    },
+    {
+      "tag": "Frame test",
+      "mode": "type",
+      "word": "GO",
+      "title": [
+        "Again."
+      ],
+      "note": "Listen for the next occurrence.",
+      "voice": "Go twice.",
+      "sec": 2,
+      "fx": "tick"
+    }
+  ]
+}

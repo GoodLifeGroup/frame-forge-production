@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "style": "tier-ranking",
+  "name": "Tier-list ranking",
+  "format": "wide",
+  "fps": 24,
+  "frames": 60,
+  "seed": 91,
+  "caption": false
+}

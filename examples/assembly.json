@@ -1,0 +1,34 @@
+{
+  "fps": 30,
+  "format": "wide",
+  "sound": "discard-source-audio",
+  "clips": [
+    {
+      "file": "channel.mp4",
+      "first": 35,
+      "stop": 125,
+      "fit": "contain",
+      "approved": true,
+      "rights": "Own Frame Forge demo export only",
+      "reason": "Establish the date"
+    },
+    {
+      "file": "channel.mp4",
+      "first": 422,
+      "stop": 527,
+      "fit": "contain",
+      "approved": true,
+      "rights": "Own Frame Forge demo export only",
+      "reason": "Jump to cargo"
+    },
+    {
+      "file": "channel.mp4",
+      "first": 716,
+      "stop": 816,
+      "fit": "contain",
+      "approved": true,
+      "rights": "Own Frame Forge demo export only",
+      "reason": "Reveal the timetable"
+    }
+  ]
+}

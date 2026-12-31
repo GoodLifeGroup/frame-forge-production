@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "needed": "Ready?",
+    "reason": "The same word opens both shots.",
+    "source": "",
+    "creator": "",
+    "terms": "",
+    "fromSeconds": null,
+    "toSeconds": null,
+    "approved": false,
+    "alternative": "type"
+  },
+  {
+    "id": 2,
+    "needed": "Again.",
+    "reason": "Listen for the next occurrence.",
+    "source": "",
+    "creator": "",
+    "terms": "",
+    "fromSeconds": null,
+    "toSeconds": null,
+    "approved": false,
+    "alternative": "type"
+  }
+]

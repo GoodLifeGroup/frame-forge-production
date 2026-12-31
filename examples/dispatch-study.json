@@ -1,0 +1,154 @@
+{
+  "name": "The fit check",
+  "series": "Illustrative demo  /  Fictional",
+  "fps": 30,
+  "seed": 76,
+  "theme": "pine",
+  "shots": [
+    {
+      "mode": "dispatch",
+      "sec": 4,
+      "fx": "brush",
+      "tag": "Synthetic records",
+      "note": "Your crew replaces equipment in Region A. Pick one record for review.",
+      "title": [
+        "Which fits",
+        "your crew?"
+      ],
+      "panel": "queue",
+      "rows": [
+        [
+          "Scheduled replacement",
+          "SYN-01    /    Region A"
+        ],
+        [
+          "Alternative supplier",
+          "SYN-02    /    Region B"
+        ],
+        [
+          "Service coverage",
+          "SYN-03    /    Region C"
+        ]
+      ]
+    },
+    {
+      "mode": "dispatch",
+      "sec": 4,
+      "fx": "tick",
+      "tag": "Offer and area",
+      "note": "It matches the work and the area. Now check the schedule.",
+      "title": [
+        "Start with",
+        "SYN-01."
+      ],
+      "panel": "ticket",
+      "code": "SYN-01",
+      "rows": [
+        [
+          "Service",
+          "Replacement"
+        ],
+        [
+          "Area",
+          "Region A"
+        ]
+      ]
+    },
+    {
+      "mode": "dispatch",
+      "sec": 4,
+      "fx": "brush",
+      "tag": "Capacity",
+      "note": "Even a matching job has to wait when the crew is full.",
+      "title": [
+        "Every slot",
+        "is booked."
+      ],
+      "panel": "week",
+      "code": "THIS WEEK",
+      "rows": [
+        [
+          "MON",
+          "BOOKED"
+        ],
+        [
+          "TUE",
+          "BOOKED"
+        ],
+        [
+          "WED",
+          "BOOKED"
+        ],
+        [
+          "THU",
+          "BOOKED"
+        ],
+        [
+          "FRI",
+          "BOOKED"
+        ]
+      ]
+    },
+    {
+      "mode": "wave",
+      "sec": 5,
+      "fx": "brush",
+      "tag": "Demand Signal Lab",
+      "note": "Website activity and signs of intent both need authorized data and available matching.",
+      "title": [
+        "Two sources",
+        "of signals."
+      ]
+    },
+    {
+      "mode": "dispatch",
+      "sec": 4,
+      "fx": "thud",
+      "tag": "Follow-up",
+      "note": "Interest doesn’t guarantee a sale. Permission is still unverified.",
+      "title": [
+        "Interest alone",
+        "isn’t consent."
+      ],
+      "panel": "hold",
+      "code": "SYN-01",
+      "word": "HOLD",
+      "rows": [
+        [
+          "Offer",
+          "Fits"
+        ],
+        [
+          "Permission",
+          "Unknown"
+        ]
+      ]
+    },
+    {
+      "mode": "dispatch",
+      "sec": 5,
+      "fx": "brush",
+      "tag": "Your turn",
+      "note": "If a check fails or the answer is unclear, keep the record on hold.",
+      "title": [
+        "Test one",
+        "offer."
+      ],
+      "panel": "check",
+      "rows": [
+        [
+          "Does it fit?",
+          "Check work and area"
+        ],
+        [
+          "Can you deliver?",
+          "Look for a free slot"
+        ],
+        [
+          "Can you reach out?",
+          "Verify permission"
+        ]
+      ]
+    }
+  ]
+}

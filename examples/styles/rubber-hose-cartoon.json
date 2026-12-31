@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "style": "rubber-hose-cartoon",
+  "name": "Rubber-hose cartoon",
+  "format": "wide",
+  "fps": 24,
+  "frames": 60,
+  "seed": 89,
+  "caption": false
+}

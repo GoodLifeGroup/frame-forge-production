@@ -1,0 +1,24 @@
+{
+  "name": "Last car home",
+  "series": "North line   /   A winter study",
+  "fps": 30,
+  "theme": "vault",
+  "seed": 512,
+  "shots": [
+    {
+      "mode": "crossing",
+      "sec": 9,
+      "light": "blue",
+      "weather": "snow",
+      "wind": "breeze",
+      "rig": "track",
+      "title": [
+        "Last car",
+        "home"
+      ],
+      "note": "Four passengers drift over the last lights in the valley.",
+      "tag": "North line",
+      "fx": "none"
+    }
+  ]
+}

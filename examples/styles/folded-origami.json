@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "style": "folded-origami",
+  "name": "Folded paper origami",
+  "format": "wide",
+  "fps": 24,
+  "frames": 60,
+  "seed": 86,
+  "caption": false
+}

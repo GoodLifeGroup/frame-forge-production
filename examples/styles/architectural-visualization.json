@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "style": "architectural-visualization",
+  "name": "Architectural visualization",
+  "format": "wide",
+  "fps": 24,
+  "frames": 60,
+  "seed": 78,
+  "caption": false
+}

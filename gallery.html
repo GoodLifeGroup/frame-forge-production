@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Screening room · Frame Forge 2.5</title>
+<style>
+*{box-sizing:border-box}body{background:#101315;color:#f4f1e9;margin:0 auto;font:16px/1.45 system-ui,sans-serif;max-width:1580px;padding:0 clamp(16px,4vw,70px) 50px}
+header,nav,.row,.links{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}header{padding:24px 0;border-bottom:1px solid #42484b;font-size:14px}b{letter-spacing:.16em}span,a{color:#ffbd79}a{text-decoration-thickness:1px;text-underline-offset:.28em}nav a{color:#eee}a:hover,a:focus{color:#e1ff9e}h1{font:400 clamp(33px,4vw,63px)/1.06 Georgia,serif;letter-spacing:-.04em;margin:0 0 16px}
+main{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(268px,1fr);gap:clamp(24px,3.6vw,60px);margin-top:32px}
+video,canvas{background:#070a0d;width:100%;height:min(57vh,40vw);display:block;object-fit:contain}section,aside{min-width:0}
+aside h2,.meta{font:600 13px/1.4 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase}aside h2{margin:0 0 12px;color:#bbc1c4}
+button{font:inherit;cursor:pointer;display:flex;align-items:center;text-align:left;gap:14px;background:transparent;color:#f4f1e9;border:0;border-top:1px solid #363c3f;width:100%;padding:14px 6px;line-height:1.4}
+button:hover,button[aria-current=true]{background:#1d2524}button[aria-current=true]{color:#ffbd79;box-shadow:inset 3px 0 #ffbd79}
+img{width:31%;height:auto;aspect-ratio:1.5;object-fit:cover;margin-left:5px}small{display:block;color:#adb8bb;margin-top:4px}button strong{font-weight:580}
+p{max-width:68ch;color:#c3c9ca;margin:0 0 24px}.meta{margin:20px 0 10px;display:block}.links{justify-content:flex-start;font-size:15px;gap:15px 22px}
+@media(max-width:860px){main{grid-template-columns:1fr;margin-top:18px}video,canvas{height:min(51vh,74vw)}header{padding:17px 0;gap:10px}nav{gap:14px}#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,285px),1fr));gap:6px}}
+[hidden]{display:none!important}.controls{padding:10px 0;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.controls button{font:600 14px system-ui;width:auto;padding:9px 11px;border:1px solid #44505a;border-radius:6px}
+#play{background:#ffbd79;color:#12151b;min-width:64px;justify-content:center}
+#scrub{min-width:96px;flex:1;accent-color:#ffbd79}output{font:13px ui-monospace,monospace}
+#reel:fullscreen{background:black;display:flex;flex-direction:column;justify-content:center}
+#reel:fullscreen canvas{height:calc(100vh - 78px)}#reel:fullscreen .controls{padding:8px 20px}
+canvas{cursor:pointer}#list button[aria-current="true"]{border-left:3px solid #ffbd79;background:#20292b}
+</style></head>
+<body><header><b>FRAME FORGE</b><nav><a href="index.html">Studio</a><a href="takes.html">Compare</a><a href="stylelab/index.html">Style Lab</a></nav></header>
+<main><section><div id="reel" hidden>
+<canvas id="live" aria-label="Animated film"></canvas><div class="controls">
+<button id="play" type="button">Play</button><input id="scrub" aria-label="Timeline" min="0" type="range" value="0" step="1">
+<output id="time"></output><button id="sound" type="button">Mute</button><button id="bigger" type="button">Expand</button></div></div><video id="player" aria-label="Selected short" preload="metadata" controls playsinline></video>
+<div aria-live="polite"><span class="meta" id="meta"></span><h1 id="title"></h1><p id="synopsis"></p></div>
+<div class="links" id="links"></div></section>
+<aside><h2>Screening room</h2><div id="list"></div></aside></main>
+<script src="engine.js"></script><script src="catalog.js"></script><script src="gallery.js"></script></body></html>

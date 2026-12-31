@@ -1,0 +1,55 @@
+{
+  "name": "The actual cost of a render",
+  "theme": "press",
+  "seed": 323,
+  "series": "Field notes / 12",
+  "fps": 30,
+  "shots": [
+    {
+      "mode": "type",
+      "tag": "Planning / demo",
+      "title": [
+        "Two seconds",
+        "per frame."
+      ],
+      "note": "A local render takes time even without per-video fees.",
+      "sec": 4,
+      "fx": "thud",
+      "word": "2s"
+    },
+    {
+      "mode": "tiles",
+      "tag": "At 30 fps / demo",
+      "title": [
+        "Ten seconds",
+        "of film."
+      ],
+      "note": "That gives the renderer three hundred pictures to make.",
+      "sec": 4,
+      "fx": "brush",
+      "rows": [
+        [
+          "Duration",
+          "10 s"
+        ],
+        [
+          "Pictures",
+          "300"
+        ]
+      ],
+      "select": 1
+    },
+    {
+      "mode": "type",
+      "tag": "One worker / demo",
+      "title": [
+        "Ten minutes",
+        "of drawing."
+      ],
+      "note": "Allow extra time for loading, encoding and review.",
+      "sec": 4,
+      "fx": "tick",
+      "word": "600s"
+    }
+  ]
+}

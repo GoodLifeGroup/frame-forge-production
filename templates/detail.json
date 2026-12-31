@@ -1,0 +1,42 @@
+{
+  "name": "Look closer at a ring",
+  "theme": "eclipse",
+  "seed": 316,
+  "series": "Field notes / 05",
+  "fps": 30,
+  "shots": [
+    {
+      "mode": "planet",
+      "tag": "Scale study",
+      "title": [
+        "A solid",
+        "disc?"
+      ],
+      "note": "The rings around Saturn look smooth from far away.",
+      "sec": 4,
+      "fx": "thud"
+    },
+    {
+      "mode": "debris",
+      "tag": "Magnified illustration",
+      "title": [
+        "Ice and",
+        "rock."
+      ],
+      "note": "The apparent surface breaks into individual pieces.",
+      "sec": 4,
+      "fx": "brush"
+    },
+    {
+      "mode": "orbits",
+      "tag": "Circular model",
+      "title": [
+        "Watch the",
+        "inside lane."
+      ],
+      "note": "The inner marker finishes a lap sooner.",
+      "sec": 5,
+      "fx": "tick"
+    }
+  ]
+}

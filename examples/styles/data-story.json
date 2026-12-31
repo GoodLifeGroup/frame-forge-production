@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "style": "data-story",
+  "name": "Data story",
+  "format": "wide",
+  "fps": 24,
+  "frames": 60,
+  "seed": 67,
+  "caption": false
+}

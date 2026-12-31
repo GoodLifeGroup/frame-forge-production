@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "style": "abstract-geometric",
+  "name": "Abstract geometric",
+  "format": "wide",
+  "fps": 24,
+  "frames": 60,
+  "seed": 77,
+  "caption": false
+}

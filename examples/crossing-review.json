@@ -1,0 +1,84 @@
+{
+  "schema": "astra-takes/1",
+  "change": "rig",
+  "mode": "clock",
+  "shape": "tall",
+  "current": [
+    269,
+    269
+  ],
+  "samples": [
+    [
+      0,
+      0
+    ],
+    [
+      67,
+      67
+    ],
+    [
+      135,
+      135
+    ],
+    [
+      202,
+      202
+    ],
+    [
+      269,
+      269
+    ]
+  ],
+  "choice": "Keep A",
+  "note": "f269 · Compare the right lamp against the frame edge. The tracking camera leaves more space ahead of the cabin. Check the apparent speed at full playback before finishing.",
+  "projects": [
+    {
+      "name": "Last car home",
+      "series": "North line   /   A winter study",
+      "fps": 30,
+      "theme": "vault",
+      "seed": 512,
+      "shots": [
+        {
+          "mode": "crossing",
+          "sec": 9,
+          "light": "blue",
+          "weather": "snow",
+          "wind": "breeze",
+          "rig": "track",
+          "title": [
+            "Last car",
+            "home"
+          ],
+          "note": "Four passengers drift over the last lights in the valley.",
+          "tag": "North line",
+          "fx": "none"
+        }
+      ]
+    },
+    {
+      "name": "Last car home",
+      "series": "North line   /   A winter study",
+      "fps": 30,
+      "theme": "vault",
+      "seed": 512,
+      "shots": [
+        {
+          "mode": "crossing",
+          "sec": 9,
+          "light": "blue",
+          "weather": "snow",
+          "wind": "breeze",
+          "rig": "locked",
+          "title": [
+            "Last car",
+            "home"
+          ],
+          "note": "Four passengers drift over the last lights in the valley.",
+          "tag": "North line",
+          "fx": "none"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "name": "Whale Mail",
+  "series": "Pelagic Post",
+  "fps": 30,
+  "theme": "pine",
+  "seed": 415,
+  "shots": [
+    {
+      "mode": "post",
+      "beat": "harbour",
+      "title": [
+        "One last letter"
+      ],
+      "note": "A tiny mail boat sets out before the light goes.",
+      "sec": 2.5,
+      "fx": "brush",
+      "tag": "harbour"
+    },
+    {
+      "mode": "post",
+      "beat": "chart",
+      "title": [
+        "An address at sea"
+      ],
+      "note": "The wax seal crosses a painted chart.",
+      "sec": 2.7,
+      "fx": "brush",
+      "tag": "chart",
+      "route": [
+        [
+          0.15,
+          0.33
+        ],
+        [
+          0.29,
+          0.66
+        ],
+        [
+          0.61,
+          0.35
+        ],
+        [
+          0.82,
+          0.59
+        ]
+      ]
+    },
+    {
+      "mode": "post",
+      "beat": "dive",
+      "title": [
+        "Down through the gold"
+      ],
+      "note": "The lamp comes on under the waves.",
+      "sec": 2.5,
+      "fx": "brush",
+      "tag": "dive"
+    },
+    {
+      "mode": "post",
+      "beat": "bloom",
+      "title": [
+        "Between the bells"
+      ],
+      "note": "Fish scatter between the jellyfish.",
+      "sec": 3.4,
+      "fx": "brush",
+      "tag": "bloom"
+    },
+    {
+      "mode": "post",
+      "beat": "eye",
+      "title": [
+        "Three knocks"
+      ],
+      "note": "A sleeping eye opens. The boat recoils.",
+      "sec": 2.8,
+      "fx": "brush",
+      "tag": "eye"
+    },
+    {
+      "mode": "post",
+      "beat": "deliver",
+      "title": [
+        "Special delivery"
+      ],
+      "note": "A letter floats out of its carrier to the whale.",
+      "sec": 3.2,
+      "fx": "brush",
+      "tag": "deliver"
+    },
+    {
+      "mode": "post",
+      "beat": "reveal",
+      "title": [
+        "The island moves"
+      ],
+      "note": "The whole whale comes into view.",
+      "sec": 2.7,
+      "fx": "brush",
+      "tag": "reveal"
+    },
+    {
+      "mode": "post",
+      "beat": "reply",
+      "title": [
+        "A reply"
+      ],
+      "note": "Two hearts rise from a plume of spray.",
+      "sec": 4.2,
+      "fx": "brush",
+      "tag": "reply"
+    }
+  ]
+}

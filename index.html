@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Frame Forge</title><link rel="stylesheet" href="studio.css"></head>
+<body>
+<header><b>FRAME FORGE</b><small><a href="gallery.html" style="color:#c4f18f">Watch films</a> &nbsp; / &nbsp; <a href="takes.html" style="color:inherit">Compare takes</a> &nbsp; / &nbsp; <a href="inspect.html" style="color:inherit">Study a local video</a> &nbsp; / &nbsp; <a href="stylelab/index.html" style="color:inherit">Style Lab</a></small></header>
+<main><section>
+<div class="bar"><label>Film <select id="film"></select></label><label>Frame <select id="shape"><option value="wide">16 × 9</option><option value="tall">9 × 16</option><option value="square">1 × 1</option><option value="feed">4 × 5</option></select></label><label><input type="checkbox" id="guides"> Guides</label></div>
+<div class="stage"><canvas id="view" aria-label="Movie preview"></canvas></div>
+<div class="bar"><button id="play">Play</button><label><input type="checkbox" id="listen"> Sound</label><input type="range" min="0" id="frame" value="0" aria-label="Seek to frame"><output id="time"></output></div>
+<nav id="cuts" aria-label="Jump to a shot"></nav>
+<p id="note" aria-live="polite"></p>
+<div class="bar"><button id="video" class="fill">Render AVI</button><button id="cancel" hidden>Cancel</button><button id="contact">12-frame sheet</button><button id="still">PNG</button><button id="cover">Share card</button><button id="sound">Foley WAV</button><button id="srt">Planned SRT</button></div>
+<details><summary>Frame review</summary><p class="hint">Pause on a problem. Click its position in the frame, or use the centre. A note records time, layout, exact project and a relative point. Reviews stay in this tab until downloaded.</p><div class="bar"><label>Observation <input id="observation" maxlength="300" placeholder="What needs to change?"></label><button id="mark">Log note</button><button id="review">Save review JSON</button></div><output id="point"></output></details><p class="hint">Choose a JSON file from the templates folder for more cuts. The canvas renders at Full HD in wide and tall. Use the CLI for supersampling, MP4 and narration. Sound previews the procedural effects.</p>
+</section>
+<aside><h1>Edit the cut</h1><p>Choose a film or open your JSON. Change the lines, timing and scene modes. Apply before saving.</p>
+<div class="bar"><label class="file">Open JSON<input id="open" type="file" accept=".json"></label><label class="file">Local images<input id="images" type="file" multiple accept="image/jpeg,image/png"></label></div>
+<div class="trim"><label for="shot">Shot</label> <select id="shot"></select>
+<div class="bar"><label>Seconds <input id="duration" type="number" min="1" max="60" step="0.1"></label><label><input type="checkbox" id="quiet"> Mute shot</label></div>
+<div class="bar"><button id="retime">Update shot</button><button id="copyShot">Duplicate</button><button id="before">Earlier</button><button id="after">Later</button><button id="removeShot">Remove</button><button id="undoShot">Undo</button></div>
+<label for="bank">Insert from another scene</label><div class="bar"><select id="bank" aria-label="Shot library"></select><button id="insertShot">Insert after</button></div><small>Choose a shot to inspect its first frame. Update before moving or copying. Apply any JSON changes first.</small></div>
+<label>Cover headline <input id="hook" placeholder="Use shot title" maxlength="46"></label><textarea id="edit" aria-label="Film JSON" spellcheck="false" wrap="off"></textarea>
+<div class="bar"><button class="fill" id="apply">Apply edits</button><button id="save">Save JSON</button><button id="revert">Revert</button></div>
+<p class="hint">Edits stay in memory. Save your JSON and original images before closing. Nothing uploads.</p></aside></main>
+<script src="catalog.js"></script><script src="engine.js"></script><script src="avi.js"></script><script src="studio.js"></script></body></html>

@@ -1,0 +1,57 @@
+{
+  "name": "Direct the movement",
+  "theme": "iris",
+  "seed": 314,
+  "series": "Field notes / 03",
+  "fps": 30,
+  "shots": [
+    {
+      "mode": "race",
+      "tag": "Look at the start",
+      "title": [
+        "Who jumps",
+        "ahead?"
+      ],
+      "note": "Follow the dot that covers most of its ground early.",
+      "sec": 4,
+      "fx": "thud"
+    },
+    {
+      "mode": "race",
+      "tag": "Look at the end",
+      "title": [
+        "Who eases",
+        "to a stop?"
+      ],
+      "note": "Watch the last few pixels on each rail.",
+      "sec": 4,
+      "fx": "brush"
+    },
+    {
+      "mode": "tiles",
+      "tag": "Editing exercise",
+      "title": [
+        "Choose by",
+        "feel."
+      ],
+      "note": "Use one timing curve for the next three cuts.",
+      "sec": 4,
+      "fx": "tick",
+      "rows": [
+        [
+          "Steady speed",
+          "Linear"
+        ],
+        [
+          "Soft ends",
+          "Smoothstep"
+        ],
+        [
+          "Quick launch",
+          "Quartic out"
+        ]
+      ],
+      "select": 2
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Frame Forge · Picture study</title><link rel="stylesheet" href="studio.css">
+<style>
+main{grid-template-columns:minmax(270px,1fr) minmax(0,1.36fr)}video{width:100%;max-height:54vh;background:#050709}#sheet{display:block;width:100%}input:not([type=range]){max-width:100%}textarea{height:6em}a{color:#c4f18f}label{display:block}strong{color:#c4f18f}#notes{display:grid;gap:10px}#notes input{width:100%}summary{margin:18px 0} @media(max-width:840px){main{grid-template-columns:1fr}}
+</style></head><body><header><b>FRAME FORGE <span>/</span> PICTURE STUDY</b><a href="index.html">Open studio</a></header>
+<main><section><h1>Study the cuts</h1>
+<p>Choose a local video you have permission to inspect. Sampling stays on this device. Keep the tab open. Ten minutes maximum.</p>
+<div class="bar"><label class="file">Choose video<input type="file" id="source" accept="video/*"></label><label>Samples per second <select id="rate"><option>2</option><option selected>6</option><option>12</option></select></label><button class="fill" id="scan">Scan</button><button id="cancel" hidden>Stop</button></div>
+<p id="status" role="status">Start with a short MP4 or WebM supported by this browser.</p>
+<video id="film" controls muted playsinline preload="auto"></video>
+<div class="bar"><label for="cut">Change threshold</label><input type="range" id="cut" min="1" max="70" step="1" value="3"><output id="value">3%</output><button id="suggest">Suggest cuts</button></div>
+<p class="hint">Start at 3% for sparse graphics. Raise it for busy footage. Bright flashes, pans and fades can mislead the detector. Review every boundary. Suggest cuts replaces manual boundary edits.</p>
+<label for="times">Cut times in seconds, excluding zero and the end</label>
+<textarea id="times" placeholder="1.8, 3.52, 6.25"></textarea>
+<div class="bar"><button id="add">Add playhead time</button><button id="apply" class="fill">Rebuild sheet</button></div>
+<p class="hint">Save notes first. Changing shot boundaries resets the notes. The export uses approximate times and leaves all footage unapproved.</p>
+</section><aside>
+<h1>Shot book</h1>
+<div class="bar"><button id="previous">Previous</button><output id="count">No shots yet</output><button id="next">Next</button></div>
+<canvas id="sheet" width="1500" height="1" aria-label="Numbered shot contact sheet"></canvas>
+<div id="notes"></div>
+<div class="bar"><button id="png">Sheet PNG</button><button id="md">VIDEO.md</button><button id="json">Review JSON</button><button id="list">Draft edit list</button></div>
+<p class="hint">This tool measures picture changes. It cannot establish which software, camera, model or production method was used. Resolve cuts at full frame rate before assembly.</p>
+</aside></main><script src="inspect-core.js"></script><script src="inspect.js"></script></body></html>

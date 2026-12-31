@@ -1,0 +1,3 @@
+shot_id,start_frame,end_exclusive,viewer_question,change_in_knowledge_or_feeling,subject_action,screen_direction,camera_reason,continuity_anchor,voice_word_or_sound,claim_source,rights_status,portrait_adjustment,acceptance,review_state
+S01,0,75,What is the courier carrying?,Envelope implies purpose,Envelope clears swell,right,Reveal seal,Envelope and round lens,foley,fictional,original,Recompose horizon and retain prop,Seal readable at phone size,pending
+S02,75,156,Where is it going?,Map promises whale destination,Trace route,right,Travel through route,Wax seal and lighthouse,foley,fictional,original,Reframe map with endpoint clearance,Route and endpoints read,pending

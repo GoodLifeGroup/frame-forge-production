@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "start": 0,
+    "endExclusive": 135,
+    "seconds": 4.5,
+    "scene": "atlas",
+    "headline": "Just one passenger.",
+    "claim": "A daily air service opens between London and Paris.",
+    "voice": "On August twenty-fifth, nineteen nineteen, the flight carried one passenger.",
+    "camera": [
+      0.87,
+      50.32,
+      1.11
+    ],
+    "action": [
+      0,
+      0
+    ],
+    "frames": [
+      0,
+      68,
+      134
+    ]
+  },
+  {
+    "id": 2,
+    "start": 135,
+    "endExclusive": 255,
+    "seconds": 4,
+    "scene": "atlas",
+    "headline": "Hounslow Heath",
+    "claim": "The aircraft left from the edge of London.",
+    "voice": "The aircraft took off from Hounslow Heath near London.",
+    "camera": [
+      0.77,
+      50.39,
+      1.15
+    ],
+    "action": [
+      0,
+      0.14
+    ],
+    "frames": [
+      135,
+      195,
+      254
+    ]
+  },
+  {
+    "id": 3,
+    "start": 255,
+    "endExclusive": 390,
+    "seconds": 4.5,
+    "scene": "atlas",
+    "headline": "A reporter on board.",
+    "claim": "The passenger worked for the Evening Standard.",
+    "voice": "That passenger was a reporter for the Evening Standard.",
+    "camera": [
+      1,
+      50.23,
+      1.01
+    ],
+    "action": [
+      0.14,
+      0.42
+    ],
+    "frames": [
+      255,
+      323,
+      389
+    ]
+  },
+  {
+    "id": 4,
+    "start": 390,
+    "endExclusive": 540,
+    "seconds": 5,
+    "scene": "atlas",
+    "headline": "What else flew?",
+    "claim": "Newspapers, Devonshire cream and grouse shared the flight.",
+    "voice": "Alongside the reporter went newspapers, Devonshire cream, and even grouse.",
+    "camera": [
+      1.07,
+      50.21,
+      1.03
+    ],
+    "action": [
+      0.42,
+      0.78
+    ],
+    "frames": [
+      390,
+      465,
+      539
+    ]
+  },
+  {
+    "id": 5,
+    "start": 540,
+    "endExclusive": 660,
+    "seconds": 4,
+    "scene": "atlas",
+    "headline": "Le Bourget near Paris.",
+    "claim": "Aircraft Transport and Travel ran the service.",
+    "voice": "The destination was Le Bourget, just outside Paris.",
+    "camera": [
+      1.28,
+      50.06,
+      1.14
+    ],
+    "action": [
+      0.78,
+      1
+    ],
+    "frames": [
+      540,
+      600,
+      659
+    ]
+  },
+  {
+    "id": 6,
+    "start": 660,
+    "endExclusive": 825,
+    "seconds": 5.5,
+    "scene": "atlas",
+    "headline": "Why this flight?",
+    "claim": "The company had flown the route before. Now it ran daily.",
+    "voice": "The company had already flown the route. What changed was the schedule. Now it was daily.",
+    "camera": [
+      1.03,
+      50.21,
+      0.96
+    ],
+    "action": [
+      1,
+      1
+    ],
+    "frames": [
+      660,
+      743,
+      824
+    ]
+  }
+]

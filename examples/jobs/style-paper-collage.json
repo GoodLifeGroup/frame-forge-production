@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "style-paper-collage",
+  "outcome": "story",
+  "style": "paper-collage",
+  "project": "examples/styles/paper-collage.json",
+  "format": "wide",
+  "preset": "draft",
+  "fps": 24,
+  "frames": 60,
+  "audio": "silent",
+  "rights": "original",
+  "brief": "Review the original paper collage starter: layered cut paper, a motivated reveal and readable motion. Not a finished film."
+}

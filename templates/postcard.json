@@ -1,0 +1,75 @@
+{
+  "name": "Route postcard / 1919",
+  "series": "Transport archive / 1919",
+  "theme": "ledger",
+  "seed": 1919,
+  "fps": 30,
+  "shots": [
+    {
+      "mode": "atlas",
+      "tag": "25 AUG 1919",
+      "title": [
+        "Just one",
+        "passenger."
+      ],
+      "note": "A daily air service opens between London and Paris.",
+      "word": "ONE",
+      "sec": 4.5,
+      "camera": [
+        0.87,
+        50.32,
+        1.11
+      ],
+      "via": [
+        0,
+        0.12
+      ],
+      "voice": "On August twenty-fifth, nineteen nineteen, the flight carried one passenger.",
+      "fx": "brush"
+    },
+    {
+      "mode": "atlas",
+      "tag": "Cargo list",
+      "title": [
+        "What else",
+        "flew?"
+      ],
+      "note": "Newspapers, Devonshire cream and grouse shared the flight.",
+      "word": "CARGO",
+      "sec": 5,
+      "camera": [
+        1.07,
+        50.21,
+        1.03
+      ],
+      "via": [
+        0.12,
+        0.82
+      ],
+      "voice": "Alongside the reporter went newspapers, Devonshire cream, and even grouse.",
+      "fx": "brush"
+    },
+    {
+      "mode": "atlas",
+      "tag": "Arrival",
+      "title": [
+        "Le Bourget",
+        "near Paris."
+      ],
+      "note": "Aircraft Transport and Travel ran the service.",
+      "word": "PARIS",
+      "sec": 4,
+      "camera": [
+        1.28,
+        50.06,
+        1.14
+      ],
+      "via": [
+        0.82,
+        1
+      ],
+      "voice": "The destination was Le Bourget, just outside Paris.",
+      "fx": "brush"
+    }
+  ]
+}

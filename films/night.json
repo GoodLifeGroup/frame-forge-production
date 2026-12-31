@@ -1,0 +1,53 @@
+{
+  "name": "The ticket marked 18",
+  "series": "Night shift / Fiction",
+  "theme": "vault",
+  "seed": 18,
+  "fps": 30,
+  "shots": [
+    {
+      "mode": "platform",
+      "sec": 4,
+      "tag": "Fiction   /   Last train",
+      "title": [
+        "One bag",
+        "left behind."
+      ],
+      "note": "The traveller remembers leaving it in locker 81.",
+      "fx": "thud"
+    },
+    {
+      "mode": "evidence",
+      "sec": 4,
+      "tag": "Check the ticket",
+      "title": [
+        "Two digits.",
+        "Wrong order."
+      ],
+      "note": "The paper claim ticket says 18. The locker reads 81.",
+      "fx": "brush"
+    },
+    {
+      "mode": "evidence",
+      "stage": "solve",
+      "sec": 4,
+      "tag": "Look again",
+      "title": [
+        "Try 18."
+      ],
+      "note": "The number on the left matches the ticket.",
+      "fx": "tick"
+    },
+    {
+      "mode": "platform",
+      "stage": "found",
+      "sec": 4,
+      "tag": "Found   /   Fiction",
+      "title": [
+        "The red bag."
+      ],
+      "note": "The traveller had remembered the digits backwards.",
+      "fx": "thud"
+    }
+  ]
+}

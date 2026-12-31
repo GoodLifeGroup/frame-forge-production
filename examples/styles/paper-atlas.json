@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "style": "paper-atlas",
+  "name": "Paper atlas",
+  "format": "wide",
+  "fps": 24,
+  "frames": 60,
+  "seed": 53,
+  "caption": false
+}

@@ -1,0 +1,28 @@
+{
+  "name": "frame-forge-production",
+  "version": "2.8.1",
+  "private": true,
+  "description": "Local motion design and frame-indexed rendering",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "npm run core && node tests/story.cjs && node tests/align.cjs",
+    "demo": "node render.cjs films/mail.json wide draft",
+    "qa": "node verify.cjs",
+    "desk": "node tools/desk.cjs films/channel.json tools/publication.json",
+    "exports": "python3 tests/exports.py",
+    "story": "node tests/story.cjs",
+    "short": "node render.cjs films/mail.json tall hd --ss=1.5",
+    "wide": "node render.cjs films/mail.json wide hd --ss=1.5",
+    "core": "node test.cjs && node tools/check-v2.cjs && node tools/check-production.cjs && node tools/check-study.cjs && node tools/check-review.cjs",
+    "workbench": "python3 tests/workbench.py",
+    "raster": "node tests/raster.cjs",
+    "styles": "node stylelab/test.cjs",
+    "production": "python3 tools/preflight.py",
+    "public-audit": "python3 tests/public_release.py"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "1.0.13"
+  }
+}

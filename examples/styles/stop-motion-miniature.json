@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "style": "stop-motion-miniature",
+  "name": "Stop-motion miniature",
+  "format": "wide",
+  "fps": 24,
+  "frames": 60,
+  "seed": 61,
+  "caption": false
+}

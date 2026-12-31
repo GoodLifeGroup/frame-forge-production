@@ -1,0 +1,43 @@
+{
+  "name": "The shape of time",
+  "series": "Motion lab   /   Timing",
+  "fps": 30,
+  "seed": 15,
+  "theme": "iris",
+  "shots": [
+    {
+      "mode": "race",
+      "sec": 4,
+      "tag": "Test 01   /   2.4 seconds",
+      "title": [
+        "Same start.",
+        "Same finish."
+      ],
+      "note": "Track the dots. Each travels the same distance over the same time.",
+      "fx": "tick"
+    },
+    {
+      "mode": "race",
+      "sec": 4,
+      "tag": "Replay   /   Watch the middle",
+      "title": [
+        "The middle",
+        "one glides."
+      ],
+      "note": "It accelerates and then slows down. The top dot keeps a constant speed.",
+      "fx": "none",
+      "theme": "press"
+    },
+    {
+      "mode": "wave",
+      "sec": 4,
+      "tag": "Application",
+      "title": [
+        "Choose the",
+        "feeling."
+      ],
+      "note": "Use a steady pace for measurement and a softer landing for attention.",
+      "fx": "brush"
+    }
+  ]
+}

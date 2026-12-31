@@ -1,0 +1,104 @@
+[
+  {
+    "id": 1,
+    "start": 0,
+    "endExclusive": 120,
+    "seconds": 4,
+    "scene": "dispatch",
+    "headline": "Which fits your crew?",
+    "claim": "Your crew replaces equipment in Region A. Pick one record for review.",
+    "voice": "You replace equipment in Region A. Which request fits?",
+    "camera": "Overhead graphic insert",
+    "action": "Ticket stack",
+    "frames": [
+      0,
+      60,
+      119
+    ]
+  },
+  {
+    "id": 2,
+    "start": 120,
+    "endExclusive": 240,
+    "seconds": 4,
+    "scene": "dispatch",
+    "headline": "Start with SYN-01.",
+    "claim": "It matches the work and the area. Now check the schedule.",
+    "voice": "This one does. Right work, right area.",
+    "camera": "Overhead graphic insert",
+    "action": "Circle work and area",
+    "frames": [
+      120,
+      180,
+      239
+    ]
+  },
+  {
+    "id": 3,
+    "start": 240,
+    "endExclusive": 360,
+    "seconds": 4,
+    "scene": "dispatch",
+    "headline": "Every slot is booked.",
+    "claim": "Even a matching job has to wait when the crew is full.",
+    "voice": "Now check your calendar. Every slot is booked.",
+    "camera": "Overhead graphic insert",
+    "action": "Close each appointment",
+    "frames": [
+      240,
+      300,
+      359
+    ]
+  },
+  {
+    "id": 4,
+    "start": 360,
+    "endExclusive": 510,
+    "seconds": 5,
+    "scene": "wave",
+    "headline": "Two sources of signals.",
+    "claim": "Website activity and signs of intent both need authorized data and available matching.",
+    "voice": "Website activity and intent need authorized data and a way to match it.",
+    "camera": "Fixed lateral view",
+    "action": "Signal sweep",
+    "frames": [
+      360,
+      435,
+      509
+    ]
+  },
+  {
+    "id": 5,
+    "start": 510,
+    "endExclusive": 630,
+    "seconds": 4,
+    "scene": "dispatch",
+    "headline": "Interest alone isn’t consent.",
+    "claim": "Interest doesn’t guarantee a sale. Permission is still unverified.",
+    "voice": "Interest alone gives you neither permission nor a sale.",
+    "camera": "Overhead graphic insert",
+    "action": "Hold stamp",
+    "frames": [
+      510,
+      570,
+      629
+    ]
+  },
+  {
+    "id": 6,
+    "start": 630,
+    "endExclusive": 780,
+    "seconds": 5,
+    "scene": "dispatch",
+    "headline": "Test one offer.",
+    "claim": "If a check fails or the answer is unclear, keep the record on hold.",
+    "voice": "Try one offer. Does it fit? Can you deliver? May you follow up?",
+    "camera": "Overhead graphic insert",
+    "action": "Three questions",
+    "frames": [
+      630,
+      705,
+      779
+    ]
+  }
+]

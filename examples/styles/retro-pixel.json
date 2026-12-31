@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "style": "retro-pixel",
+  "name": "Retro pixel animation",
+  "format": "wide",
+  "fps": 24,
+  "frames": 60,
+  "seed": 74,
+  "caption": false
+}

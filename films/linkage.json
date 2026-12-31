@@ -1,0 +1,51 @@
+{
+  "name": "The wheel and the slider",
+  "series": "Bench test / 01",
+  "theme": "vault",
+  "colors": [
+    "#0b2029",
+    "#fcf1da",
+    "#ffa35b",
+    "#b8d5ce",
+    "#31555c"
+  ],
+  "fps": 30,
+  "seed": 405,
+  "shots": [
+    {
+      "mode": "linkage",
+      "sec": 4.5,
+      "tag": "Motion study",
+      "title": [
+        "One turn.",
+        "Two motions."
+      ],
+      "note": "The left pin turns in a circle. The right one stays on a line.",
+      "fx": "tick"
+    },
+    {
+      "mode": "linkage",
+      "sec": 4.5,
+      "tag": "Stroke length",
+      "title": [
+        "How far",
+        "does it go?"
+      ],
+      "note": "From one extreme to the other, the pin travels two crank radii.",
+      "stage": "stroke",
+      "fx": "brush"
+    },
+    {
+      "mode": "linkage",
+      "sec": 6,
+      "tag": "One turn in 3 seconds",
+      "title": [
+        "Watch the",
+        "ends."
+      ],
+      "note": "The wheel turns steadily. The slider stops at each reversal.",
+      "stage": "trace",
+      "fx": "tick"
+    }
+  ]
+}

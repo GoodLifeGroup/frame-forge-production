@@ -1,0 +1,490 @@
+{
+  "schema_version": 1,
+  "recipes": [
+    {
+      "id": "tactile-character",
+      "name": "Tactile craft story",
+      "route": "code",
+      "starter": "sculpted-clay",
+      "requires_proof": false,
+      "requires_assets": false,
+      "hook": "Material-scale action",
+      "beats": [
+        "Anticipation",
+        "pose",
+        "contact",
+        "reaction",
+        "payoff"
+      ],
+      "qa": "Lock material, light, shape and step cadence.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "fiber-miniature",
+      "name": "Fiber or felt miniature",
+      "route": "code",
+      "starter": "wool-crochet",
+      "requires_proof": false,
+      "requires_assets": false,
+      "hook": "Touchable silhouette",
+      "beats": [
+        "Reveal stitch scale",
+        "gesture",
+        "consequence"
+      ],
+      "qa": "Keep fiber detail consistent; felt-applique alternative.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "painted-storybook",
+      "name": "Painted storybook",
+      "route": "code",
+      "starter": "storybook-painterly",
+      "requires_proof": false,
+      "requires_assets": false,
+      "hook": "One intriguing illustrated image",
+      "beats": [
+        "Establish",
+        "reveal",
+        "change",
+        "close"
+      ],
+      "qa": "Preserve palette, paper wash and character shape.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "folded-paper-explainer",
+      "name": "Folded paper reveal",
+      "route": "code",
+      "starter": "folded-origami",
+      "requires_proof": false,
+      "requires_assets": false,
+      "hook": "An unexplained paper shape",
+      "beats": [
+        "Unfold",
+        "compare",
+        "assemble",
+        "reveal result"
+      ],
+      "qa": "Fold geometry and shadow should agree.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "editorial-collage",
+      "name": "Editorial paper collage",
+      "route": "code",
+      "starter": "paper-collage",
+      "requires_proof": true,
+      "requires_assets": false,
+      "hook": "A material evidence object",
+      "beats": [
+        "Show source",
+        "connect cutouts",
+        "explain implications"
+      ],
+      "qa": "Source-backed claims; readable text and deliberate collage.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "chalkboard-whiteboard",
+      "name": "Progressive board explainer",
+      "route": "code",
+      "starter": "chalkboard-drawing",
+      "requires_proof": true,
+      "requires_assets": false,
+      "hook": "Draw the question first",
+      "beats": [
+        "Build final diagram backwards",
+        "reveal steps",
+        "hold result"
+      ],
+      "qa": "Keep diagram coherent and final board legible.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "mechanism-explainer",
+      "name": "Continuous spatial cause and effect",
+      "route": "code",
+      "starter": "wireframe-hologram",
+      "requires_proof": true,
+      "requires_assets": false,
+      "hook": "Mechanism in motion",
+      "beats": [
+        "Zoom/orbit to reveal cause",
+        "show result",
+        "return to whole"
+      ],
+      "qa": "Use stable geometry and validated causal labels.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "comparative-ranking",
+      "name": "Criteria-led ranking reel",
+      "route": "code",
+      "starter": "tier-ranking",
+      "requires_proof": true,
+      "requires_assets": false,
+      "hook": "Name the decision and criteria",
+      "beats": [
+        "Rank one comparison at a time",
+        "explain exceptions",
+        "recap"
+      ],
+      "qa": "Evidence and consistent rubric; no unsupported superiority claims.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "product-mascot",
+      "name": "Talking object or product mascot",
+      "route": "code",
+      "starter": "talking-object",
+      "requires_proof": false,
+      "requires_assets": false,
+      "hook": "Product object reacts to problem",
+      "beats": [
+        "Show issue",
+        "action",
+        "consequence",
+        "response"
+      ],
+      "qa": "Silent starter only; voice/lip sync needs approved speech.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "skeleton-narrative",
+      "name": "Stylized skeleton progression",
+      "route": "code",
+      "starter": "skeleton-progression",
+      "requires_proof": false,
+      "requires_assets": false,
+      "hook": "Readable recurring character",
+      "beats": [
+        "Show change across beats",
+        "reaction",
+        "reveal"
+      ],
+      "qa": "Fictional metaphor; verify factual or health assertions separately.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "notebook-diagram",
+      "name": "Notebook or field journal",
+      "route": "code",
+      "starter": "hand-drawn-notebook",
+      "requires_proof": true,
+      "requires_assets": false,
+      "hook": "A handwritten question",
+      "beats": [
+        "Draw source evidence",
+        "arrows",
+        "conclusion"
+      ],
+      "qa": "Clear terminal page; dates/claims evidenced.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "retro-fictional-broadcast",
+      "name": "Vintage fictional broadcast",
+      "route": "code",
+      "starter": "retro-broadcast",
+      "requires_proof": false,
+      "requires_assets": false,
+      "hook": "Period design and clear fictional framing",
+      "beats": [
+        "Headline",
+        "segment",
+        "graphic",
+        "signoff"
+      ],
+      "qa": "Never impersonate real news or invent testimonials.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "rubber-hose-rhythm",
+      "name": "Vintage rubber-hose motion",
+      "route": "code",
+      "starter": "rubber-hose-cartoon",
+      "requires_proof": false,
+      "requires_assets": false,
+      "hook": "Strong original pose",
+      "beats": [
+        "Anticipate",
+        "stretch",
+        "recoil",
+        "visual punchline"
+      ],
+      "qa": "Original characters and designs; no borrowed music.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "presenter-breakdown",
+      "name": "Presenter plus breakdown board",
+      "route": "hybrid",
+      "starter": "presenter-board",
+      "requires_proof": true,
+      "requires_assets": true,
+      "hook": "Visual question with presenter",
+      "beats": [
+        "Presenter introduces",
+        "board reveals",
+        "presenter reacts",
+        "result"
+      ],
+      "qa": "Actual approved presenter footage; deliberate crop, scale, eyeline and readable board.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "podcast-dialogue",
+      "name": "Two-voice podcast or interview",
+      "route": "hybrid",
+      "starter": "kinetic-editorial",
+      "requires_proof": true,
+      "requires_assets": true,
+      "hook": "A useful genuine question",
+      "beats": [
+        "Question",
+        "response",
+        "clarification",
+        "takeaway"
+      ],
+      "qa": "Separate speakers; natural pauses; disclosed dramatization if fictional.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "street-qa",
+      "name": "Street question and answer",
+      "route": "hybrid",
+      "starter": "presenter-board",
+      "requires_proof": true,
+      "requires_assets": true,
+      "hook": "Question and immediate answer",
+      "beats": [
+        "Ask",
+        "answer",
+        "follow-up",
+        "takeaway"
+      ],
+      "qa": "Consent and real quotes, or clearly disclosed scripted fiction; no fake vox pop.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "objection-debate",
+      "name": "Skeptic and answer",
+      "route": "hybrid",
+      "starter": "presenter-board",
+      "requires_proof": true,
+      "requires_assets": true,
+      "hook": "Specific credible objection",
+      "beats": [
+        "Steelman objection",
+        "proof",
+        "response",
+        "next action"
+      ],
+      "qa": "Don't impersonate experts; distinguish real proof and dialogue.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "call-in-show",
+      "name": "Call-in or advice format",
+      "route": "hybrid",
+      "starter": "retro-broadcast",
+      "requires_proof": true,
+      "requires_assets": true,
+      "hook": "Caller states a real question",
+      "beats": [
+        "Host clarifies",
+        "relevant evidence",
+        "useful response"
+      ],
+      "qa": "Consent or clearly fictional caller. Avoid fake endorsement.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "expert-seminar",
+      "name": "Expert seminar",
+      "route": "hybrid",
+      "starter": "whiteboard-drawing",
+      "requires_proof": true,
+      "requires_assets": true,
+      "hook": "One actionable question",
+      "beats": [
+        "Context",
+        "demonstration",
+        "verified result",
+        "implication"
+      ],
+      "qa": "Verified credentials or fictional disclosure; actual source assets.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "natural-founder",
+      "name": "Natural founder or UGC explainer",
+      "route": "hybrid",
+      "starter": "voice-led-explainer",
+      "requires_proof": true,
+      "requires_assets": true,
+      "hook": "Specific human problem, spoken",
+      "beats": [
+        "Hook",
+        "personal context",
+        "demonstration",
+        "useful next step"
+      ],
+      "qa": "Own/approved actor and recording, natural speech, varied crop; no synthetic evidence.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "documentary-file",
+      "name": "Evidence-led case file or newsreel",
+      "route": "hybrid",
+      "starter": "evidence-board",
+      "requires_proof": true,
+      "requires_assets": true,
+      "hook": "A documented anomaly",
+      "beats": [
+        "Evidence sequence",
+        "uncertainty",
+        "conclusion"
+      ],
+      "qa": "Clear source dates, rights, context; no sensational unsupported claims.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "song-storyboard",
+      "name": "Original song-led storyboard",
+      "route": "hybrid",
+      "starter": "rubber-hose-cartoon",
+      "requires_proof": false,
+      "requires_assets": true,
+      "hook": "Original or cleared audio establishes rhythm",
+      "beats": [
+        "Time beats to approved recording",
+        "reveal visuals",
+        "final hold"
+      ],
+      "qa": "No unauthorized protected music; use original or cleared sound; no unapproved generation.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "drama-story",
+      "name": "Short scripted visual story",
+      "route": "hybrid",
+      "starter": "illustrated-adventure",
+      "requires_proof": false,
+      "requires_assets": true,
+      "hook": "Conflict in action",
+      "beats": [
+        "Establish",
+        "turn",
+        "consequence",
+        "resolution"
+      ],
+      "qa": "Actor consent/likeness, shot continuity, truthful disclosure when needed.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "vsl",
+      "name": "Voice-led sales explanation",
+      "route": "hybrid",
+      "starter": "voice-led-explainer",
+      "requires_proof": true,
+      "requires_assets": true,
+      "hook": "Audience problem in their own terms",
+      "beats": [
+        "Mechanism",
+        "proof",
+        "objection",
+        "relevant offer",
+        "CTA"
+      ],
+      "qa": "Approved voice and script, claim evidence, offer terms, natural pacing.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "screen-demo",
+      "name": "Evidence-first product demo",
+      "route": "hybrid",
+      "starter": "cutaway-product",
+      "requires_proof": true,
+      "requires_assets": true,
+      "hook": "Actual useful product result",
+      "beats": [
+        "Show input",
+        "actual action",
+        "verified output",
+        "context"
+      ],
+      "qa": "Approved capture, redact private data, label mockups.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "split-personality",
+      "name": "Two-personality greenscreen explanation",
+      "route": "hybrid",
+      "starter": "presenter-board",
+      "requires_proof": true,
+      "requires_assets": true,
+      "hook": "Contrast two perspectives in first beat",
+      "beats": [
+        "Alternate same consenting character with distinct wardrobe and blocking",
+        "evidence",
+        "takeaway"
+      ],
+      "qa": "Continuity of identity and voice; vary position/scale; no misleading claims.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "A ring in pieces",
+  "series": "Orbital studies   /   Saturn",
+  "fps": 30,
+  "seed": 71,
+  "theme": "eclipse",
+  "shots": [
+    {
+      "mode": "planet",
+      "sec": 4,
+      "tag": "01    /    From a distance",
+      "title": [
+        "A solid disc",
+        "around Saturn?"
+      ],
+      "note": "From far away, the gaps between the pieces disappear.",
+      "fx": "thud"
+    },
+    {
+      "mode": "debris",
+      "sec": 4,
+      "tag": "02    /    Up close",
+      "title": [
+        "Look closer."
+      ],
+      "note": "Saturn’s gravity keeps separate pieces of ice and rock in orbit.",
+      "fx": "brush"
+    },
+    {
+      "mode": "orbits",
+      "sec": 5,
+      "tag": "03    /    Motion study",
+      "title": [
+        "The inside",
+        "moves faster."
+      ],
+      "note": "Follow the bright inner dot. It circles the planet first.",
+      "fx": "tick"
+    },
+    {
+      "mode": "planet",
+      "sec": 4,
+      "tag": "Illustration / Not to scale",
+      "title": [
+        "Many pieces.",
+        "Many speeds."
+      ],
+      "note": "Together they trace the rings we see from Earth.",
+      "fx": "none"
+    }
+  ]
+}

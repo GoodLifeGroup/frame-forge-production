@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "style": "cutaway-product",
+  "name": "Cutaway product",
+  "format": "wide",
+  "fps": 24,
+  "frames": 60,
+  "seed": 64,
+  "caption": false
+}

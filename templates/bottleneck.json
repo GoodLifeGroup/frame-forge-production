@@ -1,0 +1,54 @@
+{
+  "name": "Find the queue",
+  "theme": "carbon",
+  "seed": 319,
+  "series": "Field notes / 08",
+  "fps": 30,
+  "shots": [
+    {
+      "mode": "type",
+      "tag": "Print shop / demo",
+      "title": [
+        "24 orders",
+        "by noon."
+      ],
+      "note": "Each order must be printed and bound.",
+      "sec": 4,
+      "fx": "thud",
+      "word": "24"
+    },
+    {
+      "mode": "bars",
+      "tag": "Orders per shift · demo",
+      "title": [
+        "Where is",
+        "the queue?"
+      ],
+      "note": "Both stations start with an empty queue.",
+      "sec": 4,
+      "fx": "brush",
+      "rows": [
+        [
+          "Print",
+          30
+        ],
+        [
+          "Bind",
+          16
+        ]
+      ],
+      "select": 1
+    },
+    {
+      "mode": "type",
+      "tag": "One shift / demo",
+      "title": [
+        "Eight wait."
+      ],
+      "note": "At most sixteen can leave today, even if all are printed.",
+      "sec": 4,
+      "fx": "tick",
+      "word": "8"
+    }
+  ]
+}

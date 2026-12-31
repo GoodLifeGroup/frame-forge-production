@@ -1,0 +1,65 @@
+{
+  "example": true,
+  "minPairs": 3,
+  "requiredSaving": 0.2,
+  "costCap": 0,
+  "cases": [
+    {
+      "id": "product",
+      "heldOut": true,
+      "sameBrief": true,
+      "baseline": {
+        "minutes": 90
+      },
+      "candidate": {
+        "minutes": 65,
+        "cash": 0,
+        "firstPass": true,
+        "repaired": false,
+        "facts": true,
+        "rights": true,
+        "sync": true,
+        "delivery": true,
+        "humanReview": true
+      }
+    },
+    {
+      "id": "route",
+      "heldOut": true,
+      "sameBrief": true,
+      "baseline": {
+        "minutes": 120
+      },
+      "candidate": {
+        "minutes": 92,
+        "cash": 0,
+        "firstPass": false,
+        "repaired": true,
+        "facts": true,
+        "rights": true,
+        "sync": true,
+        "delivery": true,
+        "humanReview": false
+      }
+    },
+    {
+      "id": "formula",
+      "heldOut": true,
+      "sameBrief": true,
+      "baseline": {
+        "minutes": 60
+      },
+      "candidate": {
+        "minutes": 43,
+        "cash": 0,
+        "firstPass": true,
+        "repaired": false,
+        "facts": true,
+        "rights": true,
+        "sync": true,
+        "delivery": true,
+        "humanReview": true
+      }
+    }
+  ]
+}

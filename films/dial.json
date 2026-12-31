@@ -1,0 +1,54 @@
+{
+  "name": "Index 01",
+  "series": "Index   /   Concept film",
+  "fps": 30,
+  "seed": 32,
+  "theme": "carbon",
+  "shots": [
+    {
+      "mode": "lens",
+      "sec": 3,
+      "tag": "Design study    /    01",
+      "title": [
+        "One dial."
+      ],
+      "note": "An imaginary desktop controller, built from circles and light.",
+      "fx": "tick"
+    },
+    {
+      "mode": "wave",
+      "sec": 4,
+      "tag": "Signal view",
+      "title": [
+        "Find the",
+        "sweet spot."
+      ],
+      "note": "Turn to shape the curve. Release to hold it.",
+      "fx": "brush",
+      "theme": "iris"
+    },
+    {
+      "mode": "lens",
+      "sec": 4,
+      "tag": "Material study",
+      "title": [
+        "Light on",
+        "the edge."
+      ],
+      "note": "A ridged rim catches the light as the centre opens.",
+      "fx": "tick"
+    },
+    {
+      "mode": "type",
+      "sec": 3,
+      "tag": "Index    /    01",
+      "title": [
+        "Make it",
+        "your own."
+      ],
+      "note": "Start with the dial. Change the geometry, finish and motion.",
+      "fx": "thud",
+      "word": "01"
+    }
+  ]
+}

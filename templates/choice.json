@@ -1,0 +1,65 @@
+{
+  "name": "Pick a local export",
+  "theme": "pine",
+  "seed": 321,
+  "series": "Field notes / 10",
+  "fps": 30,
+  "shots": [
+    {
+      "mode": "type",
+      "tag": "Quick decision",
+      "title": [
+        "Which",
+        "export?"
+      ],
+      "note": "Start with where the cut has to play.",
+      "sec": 4,
+      "fx": "thud",
+      "word": "A/B"
+    },
+    {
+      "mode": "tiles",
+      "tag": "Review copy",
+      "title": [
+        "A quick",
+        "local pass."
+      ],
+      "note": "For a short preview, open the studio in a browser.",
+      "sec": 4,
+      "fx": "brush",
+      "rows": [
+        [
+          "Choose",
+          "Render AVI"
+        ],
+        [
+          "Review",
+          "MJPEG player"
+        ]
+      ],
+      "select": 1
+    },
+    {
+      "mode": "tiles",
+      "tag": "Delivery copy",
+      "title": [
+        "An MP4",
+        "master."
+      ],
+      "note": "For the final cut, use the command line renderer.",
+      "sec": 4,
+      "fx": "tick",
+      "rows": [
+        [
+          "Needs",
+          "Node + FFmpeg"
+        ],
+        [
+          "Then",
+          "Verify the cut"
+        ]
+      ],
+      "select": 1
+    }
+  ]
+}

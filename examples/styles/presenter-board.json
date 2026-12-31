@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "style": "presenter-board",
+  "name": "Presenter and live board",
+  "format": "wide",
+  "fps": 24,
+  "frames": 60,
+  "seed": 92,
+  "caption": false
+}

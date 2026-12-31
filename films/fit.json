@@ -1,0 +1,79 @@
+{
+  "name": "The fit check",
+  "series": "Frame Forge",
+  "theme": "press",
+  "seed": 512,
+  "fps": 30,
+  "shots": [
+    {
+      "mode": "courier",
+      "beat": "drive",
+      "sec": 3,
+      "fx": "brush",
+      "title": [
+        "One more",
+        "job?"
+      ],
+      "tag": "drive",
+      "note": "A field crew gets another request."
+    },
+    {
+      "mode": "courier",
+      "beat": "route",
+      "sec": 2.8,
+      "fx": "brush",
+      "title": [
+        "Right work.",
+        "Right area."
+      ],
+      "tag": "route",
+      "note": "The job and the route both fit."
+    },
+    {
+      "mode": "courier",
+      "beat": "time",
+      "sec": 2.4,
+      "fx": "brush",
+      "title": [
+        "Today"
+      ],
+      "tag": "time",
+      "note": "The last free slot disappears."
+    },
+    {
+      "mode": "courier",
+      "beat": "brake",
+      "sec": 1.8,
+      "fx": "brush",
+      "title": [
+        "Full."
+      ],
+      "tag": "brake",
+      "note": "The van brakes."
+    },
+    {
+      "mode": "courier",
+      "beat": "call",
+      "sec": 3.6,
+      "fx": "brush",
+      "title": [
+        "Permission",
+        "to call?"
+      ],
+      "tag": "call",
+      "note": "No answer yet. Keep the call on hold."
+    },
+    {
+      "mode": "courier",
+      "beat": "park",
+      "sec": 3.4,
+      "fx": "brush",
+      "title": [
+        "Check first.",
+        "Then call."
+      ],
+      "tag": "park",
+      "note": "Confirm fit, capacity and permission."
+    }
+  ]
+}

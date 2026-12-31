@@ -1,0 +1,42 @@
+{
+  "name": "The wrong locker",
+  "theme": "vault",
+  "seed": 317,
+  "series": "Field notes / 06",
+  "fps": 30,
+  "shots": [
+    {
+      "mode": "platform",
+      "tag": "Fiction / 01",
+      "title": [
+        "Last train.",
+        "Lost bag."
+      ],
+      "note": "You remember locker 81. You kept the ticket.",
+      "sec": 4,
+      "fx": "thud"
+    },
+    {
+      "mode": "evidence",
+      "tag": "Fiction / 02",
+      "title": [
+        "Read the",
+        "ticket."
+      ],
+      "note": "Which number should you try?",
+      "sec": 4,
+      "fx": "brush"
+    },
+    {
+      "mode": "platform",
+      "tag": "Fiction / 03",
+      "title": [
+        "It was 18."
+      ],
+      "note": "The digits were right. Their order was wrong.",
+      "sec": 4,
+      "fx": "tick",
+      "stage": "found"
+    }
+  ]
+}

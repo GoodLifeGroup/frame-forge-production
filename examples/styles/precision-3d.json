@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "style": "precision-3d",
+  "name": "Precision 3D",
+  "format": "wide",
+  "fps": 24,
+  "frames": 60,
+  "seed": 58,
+  "caption": false
+}

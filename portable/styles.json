@@ -1,0 +1,1186 @@
+{
+  "schema_version": 1,
+  "profiles": [
+    {
+      "id": "illustrated-adventure",
+      "outcomes": [
+        "story",
+        "educational"
+      ],
+      "engine": "canvas",
+      "status": "native",
+      "example": "films/mail.json",
+      "signature": "Expressive character, layered atmosphere, visual payoff; opening question and motivated cuts.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/illustrated-adventure.json",
+        "name": "Illustrated adventure",
+        "family": "Narrative 2D",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "illustrated-chase",
+      "outcomes": [
+        "story"
+      ],
+      "engine": "canvas",
+      "status": "native",
+      "example": "films/ember.json",
+      "signature": "Anticipation, acceleration, contact, recoil, reaction; scale and direction continuity.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/illustrated-chase.json",
+        "name": "Illustrated chase",
+        "family": "Narrative 2D",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "paper-atlas",
+      "outcomes": [
+        "documentary",
+        "educational"
+      ],
+      "engine": "canvas",
+      "status": "native",
+      "example": "films/channel.json",
+      "signature": "Shared geographic coordinates, ink reveal, sparse accents, map continuity and source-backed labels.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/paper-atlas.json",
+        "name": "Paper atlas",
+        "family": "Documentary / geography",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "evidence-board",
+      "outcomes": [
+        "documentary",
+        "educational"
+      ],
+      "engine": "canvas",
+      "status": "native",
+      "example": "films/night.json",
+      "signature": "Physical clue, readable insert, consequence; claims travel with sources.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/evidence-board.json",
+        "name": "Evidence board",
+        "family": "Documentary / investigation",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "service-spot",
+      "outcomes": [
+        "ad",
+        "product"
+      ],
+      "engine": "canvas",
+      "status": "native",
+      "example": "films/fit.json",
+      "signature": "One buyer question, demonstration of mechanism, truthful proof, then ask.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/service-spot.json",
+        "name": "Service spot",
+        "family": "Commercial 2D",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "technical-mechanism",
+      "outcomes": [
+        "educational",
+        "product"
+      ],
+      "engine": "canvas",
+      "status": "native",
+      "example": "films/linkage.json",
+      "signature": "Constrained motion, changing quantities, a physical explanation.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/technical-mechanism.json",
+        "name": "Technical mechanism",
+        "family": "Engineering 2D",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "stylized-3d",
+      "outcomes": [
+        "story",
+        "product"
+      ],
+      "engine": "blender",
+      "status": "manual-native",
+      "example": "extras/postboat.py",
+      "signature": "Sculpted silhouette, material response, optical reveal, intentional lens and movement.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/stylized-3d.json",
+        "name": "Stylized 3D",
+        "family": "Procedural 3D",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "precision-3d",
+      "outcomes": [
+        "product",
+        "educational"
+      ],
+      "engine": "blender",
+      "status": "manual-native",
+      "example": "extras/iris.py",
+      "signature": "Clear geometry and joints, exploded views only when explanatory, fit/contact QA.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/precision-3d.json",
+        "name": "Precision 3D",
+        "family": "Procedural 3D",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "kinetic-editorial",
+      "outcomes": [
+        "product",
+        "ad",
+        "educational"
+      ],
+      "engine": "remotion",
+      "status": "candidate",
+      "signature": "Typography, purposeful shared-element choreography, verified UI/footage, audio-locked pacing.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/kinetic-editorial.json",
+        "name": "Kinetic editorial",
+        "family": "Typography / editorial",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "paper-collage",
+      "outcomes": [
+        "story",
+        "documentary"
+      ],
+      "engine": "canvas",
+      "status": "prototype-needed",
+      "signature": "Tactile fibres, irregular cut edges, constrained palette, actual layers, camera through a shape.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/paper-collage.json",
+        "name": "Paper collage",
+        "family": "Tactile 2D",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "stop-motion-miniature",
+      "outcomes": [
+        "story",
+        "ad"
+      ],
+      "engine": "blender",
+      "status": "prototype-needed",
+      "signature": "Handcrafted material, stepped poses, practical light, controlled imperfect motion.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/stop-motion-miniature.json",
+        "name": "Stop-motion miniature",
+        "family": "Craft / 3D",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "cel-character-comedy",
+      "outcomes": [
+        "story",
+        "ad"
+      ],
+      "engine": "canvas",
+      "status": "prototype-needed",
+      "signature": "Distinct silhouettes, squash/stretch, pose-to-pose timing and a reaction payoff.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/cel-character-comedy.json",
+        "name": "Cel character comedy",
+        "family": "Character animation",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "ink-engraved-history",
+      "outcomes": [
+        "documentary",
+        "educational"
+      ],
+      "engine": "canvas",
+      "status": "prototype-needed",
+      "signature": "Etching, hatching, limited colour, one coherent chart, sourced claims.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/ink-engraved-history.json",
+        "name": "Ink engraved history",
+        "family": "Documentary / illustration",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "cutaway-product",
+      "outcomes": [
+        "product",
+        "ad",
+        "educational"
+      ],
+      "engine": "blender",
+      "status": "prototype-needed",
+      "signature": "Sectional geometry, material differentiation and one demonstrable mechanism.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/cutaway-product.json",
+        "name": "Cutaway product",
+        "family": "Engineering 3D",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "cinematic-product",
+      "outcomes": [
+        "product",
+        "ad"
+      ],
+      "engine": "blender",
+      "status": "prototype-needed",
+      "signature": "Macro texture, specular control, reveal motivated by geometry, deliberate silence.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/cinematic-product.json",
+        "name": "Cinematic product",
+        "family": "Commercial 3D",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "math-visualization",
+      "outcomes": [
+        "educational"
+      ],
+      "engine": "manim",
+      "status": "candidate",
+      "signature": "Transform equations by meaning, paired visual model and symbolic proof.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/math-visualization.json",
+        "name": "Math visualization",
+        "family": "Education / mathematics",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "data-story",
+      "outcomes": [
+        "educational",
+        "documentary",
+        "product"
+      ],
+      "engine": "motion-canvas",
+      "status": "candidate",
+      "signature": "Direct-label quantities, baseline and comparison, reveal effect rather than decoration.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/data-story.json",
+        "name": "Data story",
+        "family": "Data visualization",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "interactive-3d-to-film",
+      "outcomes": [
+        "product",
+        "educational"
+      ],
+      "engine": "three",
+      "status": "candidate",
+      "signature": "One spatial insight, reproducible frame stepping, material and camera control.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/interactive-3d-to-film.json",
+        "name": "Interactive 3D to film",
+        "family": "Procedural 3D",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "archival-mosaic",
+      "outcomes": [
+        "documentary"
+      ],
+      "engine": "remotion",
+      "status": "candidate",
+      "signature": "Cleared primary sources, purposeful crops, dated provenance, legible documents.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/archival-mosaic.json",
+        "name": "Archival mosaic",
+        "family": "Documentary / editorial",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "voice-led-explainer",
+      "outcomes": [
+        "educational",
+        "product",
+        "ad"
+      ],
+      "engine": "remotion",
+      "status": "candidate",
+      "signature": "Approved audio is timing authority; visual explanation, not sentence-by-sentence stock imagery.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/voice-led-explainer.json",
+        "name": "Voice-led explainer",
+        "family": "Narration-aligned visual",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "chapter-documentary",
+      "outcomes": [
+        "documentary",
+        "educational"
+      ],
+      "engine": "ffmpeg",
+      "status": "manual-native",
+      "example": "examples/episode.json",
+      "signature": "Question-answer chapter structure, common style and narration, individually replaceable chapters.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/chapter-documentary.json",
+        "name": "Chapter documentary",
+        "family": "Long-form editorial",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "isometric-process",
+      "outcomes": [
+        "educational",
+        "product",
+        "ad"
+      ],
+      "engine": "style-lab",
+      "status": "starter-native",
+      "signature": "Spatially coherent process flow, staged components, clear directional motion.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/isometric-process.json",
+        "name": "Isometric process",
+        "family": "Process / spatial diagram",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "whiteboard-drawing",
+      "outcomes": [
+        "educational",
+        "product"
+      ],
+      "engine": "style-lab",
+      "status": "starter-native",
+      "signature": "Progressive line drawing, simple explanatory shapes, revealed in cause-and-effect order.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/whiteboard-drawing.json",
+        "name": "Whiteboard line drawing",
+        "family": "Explainer / instruction",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "retro-pixel",
+      "outcomes": [
+        "story",
+        "ad"
+      ],
+      "engine": "style-lab",
+      "status": "starter-native",
+      "signature": "Grid-aligned pixels, restricted palette, authentic stepped movement.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/retro-pixel.json",
+        "name": "Retro pixel animation",
+        "family": "Pixel art / game-like",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "comic-graphic-novel",
+      "outcomes": [
+        "story",
+        "documentary"
+      ],
+      "engine": "style-lab",
+      "status": "starter-native",
+      "signature": "Panel rhythm, graphic shadows, bold shapes, clear reading order.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/comic-graphic-novel.json",
+        "name": "Comic graphic novel",
+        "family": "Graphic storytelling",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "minimal-brand",
+      "outcomes": [
+        "ad",
+        "product"
+      ],
+      "engine": "style-lab",
+      "status": "starter-native",
+      "signature": "Generous negative space, restrained movement, a single brand thesis.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/minimal-brand.json",
+        "name": "Minimal brand motion",
+        "family": "Advertising / brand",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "abstract-geometric",
+      "outcomes": [
+        "ad",
+        "story"
+      ],
+      "engine": "style-lab",
+      "status": "starter-native",
+      "signature": "Geometric hierarchy, deliberate timing, rhythm, no incidental ornament.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/abstract-geometric.json",
+        "name": "Abstract geometric",
+        "family": "Motion graphics / geometric",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "architectural-visualization",
+      "outcomes": [
+        "product",
+        "educational"
+      ],
+      "engine": "style-lab",
+      "status": "starter-native",
+      "signature": "Spatial legibility, massing, motivated camera and scale.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/architectural-visualization.json",
+        "name": "Architectural visualization",
+        "family": "Procedural 3D / space",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "cinematic-title",
+      "outcomes": [
+        "story",
+        "documentary"
+      ],
+      "engine": "style-lab",
+      "status": "starter-native",
+      "signature": "A visual motif, optical depth, purposeful reveal, constrained typography.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/cinematic-title.json",
+        "name": "Cinematic title sequence",
+        "family": "Title / editorial",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "motion-infographic",
+      "outcomes": [
+        "educational",
+        "product",
+        "ad"
+      ],
+      "engine": "style-lab",
+      "status": "starter-native",
+      "signature": "Quantities and comparisons drive motion; direct labels, honest units.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/motion-infographic.json",
+        "name": "Motion infographic",
+        "family": "Education / editorial",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "motion-typography",
+      "outcomes": [
+        "ad",
+        "educational",
+        "product"
+      ],
+      "engine": "style-lab",
+      "status": "starter-native",
+      "signature": "Type hierarchy, meaningful reveals, rhythmic accents, avoid over-animation.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/motion-typography.json",
+        "name": "Motion typography",
+        "family": "Typography / short-form",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "watercolor-painterly",
+      "outcomes": [
+        "story",
+        "educational"
+      ],
+      "engine": "style-lab",
+      "status": "starter-native",
+      "example": "examples/styles/watercolor-painterly.json",
+      "signature": "Pigment washes, paper grain, softly expanding forms, controlled wet edges.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/watercolor-painterly.json",
+        "name": "Watercolor painterly",
+        "family": "Material / painted illustration",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "wool-crochet",
+      "outcomes": [
+        "story",
+        "ad",
+        "product"
+      ],
+      "engine": "style-lab",
+      "status": "starter-native",
+      "example": "examples/styles/wool-crochet.json",
+      "signature": "Visible fiber, knitted loops, tactile miniature motion; consistent material scale.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/wool-crochet.json",
+        "name": "Wool and crochet",
+        "family": "Material / fiber miniature",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "sculpted-clay",
+      "outcomes": [
+        "story",
+        "ad",
+        "product"
+      ],
+      "engine": "style-lab",
+      "status": "starter-native",
+      "example": "examples/styles/sculpted-clay.json",
+      "signature": "Sculptural forms, matte material, stepped poses; keep silhouette and clay texture locked.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/sculpted-clay.json",
+        "name": "Sculpted clay miniature",
+        "family": "Material / clay stop motion",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "felt-applique",
+      "outcomes": [
+        "story",
+        "ad"
+      ],
+      "engine": "style-lab",
+      "status": "starter-native",
+      "example": "examples/styles/felt-applique.json",
+      "signature": "Stitched edge, layered felt, tactile cutout; consistent seam and fibers.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/felt-applique.json",
+        "name": "Felt appliqué miniature",
+        "family": "Material / stitched craft",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "folded-origami",
+      "outcomes": [
+        "story",
+        "educational"
+      ],
+      "engine": "style-lab",
+      "status": "starter-native",
+      "example": "examples/styles/folded-origami.json",
+      "signature": "Geometric folds, paper planes, crisp crease lines and motivated reveal.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/folded-origami.json",
+        "name": "Folded paper origami",
+        "family": "Material / paper construction",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "chalkboard-drawing",
+      "outcomes": [
+        "educational",
+        "ad"
+      ],
+      "engine": "style-lab",
+      "status": "starter-native",
+      "example": "examples/styles/chalkboard-drawing.json",
+      "signature": "Hand-drawn diagrams, chalk dust, progressive strokes; plan final board before motion.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/chalkboard-drawing.json",
+        "name": "Chalkboard drawing",
+        "family": "Teaching / handmade diagrams",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "wireframe-hologram",
+      "outcomes": [
+        "educational",
+        "product"
+      ],
+      "engine": "style-lab",
+      "status": "starter-native",
+      "example": "examples/styles/wireframe-hologram.json",
+      "signature": "Spatial wireframe, scan, orbit and highlighted mechanism; real engineering claims require evidence.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/wireframe-hologram.json",
+        "name": "Wireframe hologram",
+        "family": "Technical / spatial schematic",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "rubber-hose-cartoon",
+      "outcomes": [
+        "story",
+        "ad"
+      ],
+      "engine": "style-lab",
+      "status": "starter-native",
+      "example": "examples/styles/rubber-hose-cartoon.json",
+      "signature": "Elastic limbs, exaggerated poses and rhythmic squash; original character, no protected cartoon.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/rubber-hose-cartoon.json",
+        "name": "Rubber-hose cartoon",
+        "family": "Narrative / vintage cartoon",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "retro-broadcast",
+      "outcomes": [
+        "documentary",
+        "story"
+      ],
+      "engine": "style-lab",
+      "status": "starter-native",
+      "example": "examples/styles/retro-broadcast.json",
+      "signature": "Scanlines, broadcast graphics and period color; expressly fictional or sourced reporting.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/retro-broadcast.json",
+        "name": "Retro broadcast graphics",
+        "family": "Editorial / fictional broadcast",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "tier-ranking",
+      "outcomes": [
+        "educational",
+        "product"
+      ],
+      "engine": "style-lab",
+      "status": "starter-native",
+      "example": "examples/styles/tier-ranking.json",
+      "signature": "Criteria-first comparison, clear tier labels and card placement; never invent ranking evidence.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/tier-ranking.json",
+        "name": "Tier-list ranking",
+        "family": "Comparison / editorial",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "presenter-board",
+      "outcomes": [
+        "educational",
+        "ad"
+      ],
+      "engine": "style-lab",
+      "status": "starter-native",
+      "example": "examples/styles/presenter-board.json",
+      "signature": "Original illustrated presenter beside progressive board with reserved safe areas.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/presenter-board.json",
+        "name": "Presenter and live board",
+        "family": "Editorial / presenter layout",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "talking-object",
+      "outcomes": [
+        "product",
+        "ad",
+        "story"
+      ],
+      "engine": "style-lab",
+      "status": "starter-native",
+      "example": "examples/styles/talking-object.json",
+      "signature": "Expressive object with readable poses and reaction; no fake product proof or audio.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/talking-object.json",
+        "name": "Expressive talking object",
+        "family": "Character / product metaphor",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "skeleton-progression",
+      "outcomes": [
+        "story",
+        "educational"
+      ],
+      "engine": "style-lab",
+      "status": "starter-native",
+      "example": "examples/styles/skeleton-progression.json",
+      "signature": "Reusable stylized anatomy motif in an illustrative progression; not clinical advice.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/skeleton-progression.json",
+        "name": "Skeleton progression",
+        "family": "Narrative / stylized anatomy",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "hand-drawn-notebook",
+      "outcomes": [
+        "educational",
+        "documentary"
+      ],
+      "engine": "style-lab",
+      "status": "starter-native",
+      "example": "examples/styles/hand-drawn-notebook.json",
+      "signature": "Ink progression on ruled paper; annotated arrows, intentional line reveal.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/hand-drawn-notebook.json",
+        "name": "Hand-drawn notebook",
+        "family": "Editorial / hand-rendered teaching",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    },
+    {
+      "id": "storybook-painterly",
+      "outcomes": [
+        "story",
+        "educational"
+      ],
+      "engine": "style-lab",
+      "status": "starter-native",
+      "example": "examples/styles/storybook-painterly.json",
+      "signature": "Painterly storybook depth, gentle motion and recurring original visual motif.",
+      "starter": {
+        "status": "render-ready-starter",
+        "engine": "style-lab",
+        "project": "examples/styles/storybook-painterly.json",
+        "name": "Painterly storybook",
+        "family": "Narrative / storybook illustration",
+        "formats": [
+          "wide",
+          "tall",
+          "square",
+          "feed"
+        ],
+        "audio": "silent",
+        "creative_approval": "PENDING"
+      }
+    }
+  ]
+}

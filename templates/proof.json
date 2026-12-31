@@ -1,0 +1,53 @@
+{
+  "name": "Make the claim visible",
+  "theme": "carbon",
+  "seed": 315,
+  "series": "Field notes / 04",
+  "fps": 30,
+  "shots": [
+    {
+      "mode": "lens",
+      "tag": "Object study",
+      "title": [
+        "One knob.",
+        "One job."
+      ],
+      "note": "A concept for a dimmer on a crowded desk.",
+      "sec": 4,
+      "fx": "thud"
+    },
+    {
+      "mode": "wave",
+      "tag": "Concept sketch",
+      "title": [
+        "Turn it",
+        "down."
+      ],
+      "note": "The curves illustrate the idea of a changing signal.",
+      "sec": 4,
+      "fx": "brush"
+    },
+    {
+      "mode": "tiles",
+      "tag": "Prototype test",
+      "title": [
+        "Can you",
+        "find it?"
+      ],
+      "note": "Give someone the model in low light. Watch their hand.",
+      "sec": 4,
+      "fx": "tick",
+      "rows": [
+        [
+          "Target",
+          "Brightness"
+        ],
+        [
+          "Observe",
+          "First touch"
+        ]
+      ],
+      "select": 1
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "style": "ink-engraved-history",
+  "name": "Ink engraved history",
+  "format": "wide",
+  "fps": 24,
+  "frames": 60,
+  "seed": 63,
+  "caption": false
+}

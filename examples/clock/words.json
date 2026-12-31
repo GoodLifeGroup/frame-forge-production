@@ -1,0 +1,22 @@
+[
+  {
+    "word": "Go",
+    "start": 0,
+    "end": 0.3
+  },
+  {
+    "word": "once.",
+    "start": 0.42,
+    "end": 1.15
+  },
+  {
+    "word": "Go",
+    "start": 1.8,
+    "end": 2.2
+  },
+  {
+    "word": "twice.",
+    "start": 2.3,
+    "end": 2.8
+  }
+]

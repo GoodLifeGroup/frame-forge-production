@@ -1,0 +1,58 @@
+{
+  "name": "A six-second edit",
+  "theme": "eclipse",
+  "seed": 322,
+  "series": "Field notes / 11",
+  "fps": 30,
+  "shots": [
+    {
+      "mode": "type",
+      "tag": "24 fps example",
+      "title": [
+        "144 frames."
+      ],
+      "note": "You have six seconds to tell the story.",
+      "sec": 3,
+      "fx": "thud",
+      "word": "144"
+    },
+    {
+      "mode": "bars",
+      "tag": "Frame budget · 24 fps",
+      "title": [
+        "Where will",
+        "they go?"
+      ],
+      "note": "The reveal gets as long as the other two beats together.",
+      "sec": 4,
+      "fx": "brush",
+      "rows": [
+        [
+          "Hook",
+          24
+        ],
+        [
+          "Action",
+          48
+        ],
+        [
+          "Reveal",
+          72
+        ]
+      ],
+      "select": 2
+    },
+    {
+      "mode": "type",
+      "tag": "Last frame",
+      "title": [
+        "End on",
+        "143."
+      ],
+      "note": "Start counting at zero. Frame 144 starts the next shot.",
+      "sec": 4,
+      "fx": "tick",
+      "word": "143"
+    }
+  ]
+}

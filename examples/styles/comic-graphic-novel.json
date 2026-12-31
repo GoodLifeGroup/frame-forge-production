@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "style": "comic-graphic-novel",
+  "name": "Comic graphic novel",
+  "format": "wide",
+  "fps": 24,
+  "frames": 60,
+  "seed": 75,
+  "caption": false
+}

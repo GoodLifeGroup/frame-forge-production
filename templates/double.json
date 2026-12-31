@@ -1,0 +1,65 @@
+{
+  "name": "A percentage with a denominator",
+  "theme": "press",
+  "seed": 313,
+  "series": "Field notes / 02",
+  "fps": 30,
+  "shots": [
+    {
+      "mode": "type",
+      "tag": "Demo figures",
+      "title": [
+        "A 100%",
+        "increase."
+      ],
+      "note": "How many more people walked in?",
+      "sec": 4,
+      "fx": "thud",
+      "word": "100%"
+    },
+    {
+      "mode": "bars",
+      "tag": "Visitors · demo",
+      "title": [
+        "From two",
+        "to four."
+      ],
+      "note": "The entire change fits on two fingers.",
+      "sec": 4,
+      "fx": "brush",
+      "rows": [
+        [
+          "Monday",
+          2
+        ],
+        [
+          "Tuesday",
+          4
+        ]
+      ],
+      "select": 1
+    },
+    {
+      "mode": "tiles",
+      "tag": "Write the caption",
+      "title": [
+        "Give both",
+        "numbers."
+      ],
+      "note": "Four visitors today, up from two yesterday.",
+      "sec": 4,
+      "fx": "tick",
+      "rows": [
+        [
+          "Relative",
+          "+100%"
+        ],
+        [
+          "Absolute",
+          "+2 visitors"
+        ]
+      ],
+      "select": 1
+    }
+  ]
+}

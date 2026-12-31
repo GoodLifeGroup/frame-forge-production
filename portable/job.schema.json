@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Frame Forge portable job",
+  "type":"object","additionalProperties":false,
+  "required":["schema_version","id","outcome","style","project","format","preset","fps","frames","audio","rights","brief"],
+  "properties":{
+    "schema_version":{"const":1},
+    "id":{"type":"string","pattern":"^[a-z][a-z0-9-]{0,63}$"},
+    "outcome":{"enum":["story","ad","product","educational","documentary"]},
+    "style":{"type":"string"},
+    "project":{"type":"string","description":"Reviewed repo-relative local source; no URLs."},
+    "format":{"enum":["wide","tall","square","feed"]},
+    "preset":{"enum":["draft","hd","uhd"]},
+    "fps":{"enum":[24,25,30,48,50,60]},
+    "frames":{"type":"integer","minimum":1,"maximum":36000},
+    "audio":{"enum":["foley","silent","approved-voice"]},
+    "rights":{"enum":["original","cleared","pending"]},
+    "brief":{"type":"string","minLength":1,"maxLength":2000}
+  }
+}

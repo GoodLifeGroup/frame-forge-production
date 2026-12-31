@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "style": "talking-object",
+  "name": "Expressive talking object",
+  "format": "wide",
+  "fps": 24,
+  "frames": 60,
+  "seed": 93,
+  "caption": false
+}

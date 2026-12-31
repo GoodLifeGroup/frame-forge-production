@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "style": "stylized-3d",
+  "name": "Stylized 3D",
+  "format": "wide",
+  "fps": 24,
+  "frames": 60,
+  "seed": 57,
+  "caption": false
+}

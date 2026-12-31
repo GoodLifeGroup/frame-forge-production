@@ -1,0 +1,54 @@
+{
+  "name": "How many seats?",
+  "theme": "pine",
+  "seed": 312,
+  "series": "Field notes / 01",
+  "fps": 30,
+  "shots": [
+    {
+      "mode": "type",
+      "tag": "Pop quiz",
+      "title": [
+        "A van has",
+        "12 seats."
+      ],
+      "note": "Nine people have already booked.",
+      "sec": 4,
+      "fx": "thud",
+      "word": "12"
+    },
+    {
+      "mode": "bars",
+      "tag": "Seats · example",
+      "title": [
+        "Room for",
+        "four more?"
+      ],
+      "note": "Count the gap before the next card.",
+      "sec": 4,
+      "fx": "brush",
+      "rows": [
+        [
+          "Booked",
+          9
+        ],
+        [
+          "Seats",
+          12
+        ]
+      ],
+      "select": 1
+    },
+    {
+      "mode": "type",
+      "tag": "Answer",
+      "title": [
+        "Three fit."
+      ],
+      "note": "For four to ride together, one seat has to open up.",
+      "sec": 4,
+      "fx": "tick",
+      "word": "3"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "name": "A one-day exhibition",
+  "theme": "iris",
+  "seed": 320,
+  "series": "Field notes / 09",
+  "fps": 30,
+  "shots": [
+    {
+      "mode": "type",
+      "tag": "Fictional exhibition",
+      "title": [
+        "The room",
+        "of echoes."
+      ],
+      "note": "An afternoon of drawing with sound.",
+      "sec": 4,
+      "fx": "thud",
+      "word": "ECHO"
+    },
+    {
+      "mode": "wave",
+      "tag": "Live sketch / demo",
+      "title": [
+        "Hum one",
+        "note."
+      ],
+      "note": "Imagine a wall that draws every wobble.",
+      "sec": 4,
+      "fx": "brush"
+    },
+    {
+      "mode": "tiles",
+      "tag": "Invitation / sample",
+      "title": [
+        "Save a",
+        "seat."
+      ],
+      "note": "Sample invitation for an imagined exhibition.",
+      "sec": 4,
+      "fx": "tick",
+      "rows": [
+        [
+          "Doors",
+          "14:00"
+        ],
+        [
+          "Drawing lab",
+          "14:30"
+        ]
+      ],
+      "select": 1
+    }
+  ]
+}
