@@ -485,6 +485,261 @@
       "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
       "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
       "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "single-message-presenter",
+      "name": "Single-message direct address",
+      "route": "hybrid",
+      "starter": "presenter-board",
+      "requires_proof": true,
+      "requires_assets": true,
+      "hook": "Start on the relevant audience problem, not a greeting",
+      "beats": [
+        "Specific viewer question",
+        "One useful answer",
+        "Concrete evidence or example",
+        "Earned next action"
+      ],
+      "qa": "Real consenting speaker; no fabricated testimonial. One short readable headline; review hook, clarity and truthful CTA.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "reaction-to-product-proof",
+      "name": "Reaction to actual product proof",
+      "route": "hybrid",
+      "starter": "cutaway-product",
+      "requires_proof": true,
+      "requires_assets": true,
+      "hook": "Show a justified reaction or surprising product result",
+      "beats": [
+        "Establish context",
+        "Brief reaction",
+        "Hard cut to actual product action",
+        "Verified result"
+      ],
+      "qa": "Use consenting performers or transparent fiction. No stranger identity swap, false endorsement, artifact hiding or detector-evasion. Inspect hands, eyes, product capture and continuity.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "retro-low-poly-sitcom",
+      "name": "Original retro low-poly episodic comedy",
+      "route": "code",
+      "starter": "stylized-3d",
+      "requires_proof": false,
+      "requires_assets": false,
+      "hook": "A visual or spoken conflict starts immediately",
+      "beats": [
+        "Introduce conflict in action",
+        "Escalate with prop",
+        "Change camera for response",
+        "Unexpected consequence",
+        "Reaction hold"
+      ],
+      "qa": "New original cast, set and jokes; lock silhouette, wardrobe, voice and eye line. Dialogue pace measured from recording, not mandatory speed-up. No copied game assets.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "block-world-microstory",
+      "name": "Original block-built world microstory",
+      "route": "code",
+      "starter": "stylized-3d",
+      "requires_proof": false,
+      "requires_assets": false,
+      "hook": "A small character faces an urgent choice",
+      "beats": [
+        "Visible rule",
+        "Obstacle",
+        "Attempt",
+        "Reversal",
+        "Payoff"
+      ],
+      "qa": "Use independently designed geometry and proportions, cinematic shot variation and exact continuity. No recognizable game characters, logos, sample soundtrack or default cloud TTS.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "parallel-progress-comparison",
+      "name": "Parallel progress over time",
+      "route": "code",
+      "starter": "motion-infographic",
+      "requires_proof": true,
+      "requires_assets": false,
+      "hook": "Two comparable starting states",
+      "beats": [
+        "Establish equal baseline and period",
+        "Track the same measurable events",
+        "Show cumulative divergence",
+        "Label result and assumptions"
+      ],
+      "qa": "Use honest observed or explicitly hypothetical values, not guaranteed app outcomes. Keep time scale constant, avoid strobing, test start/end states and legibility.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "motif-match-montage",
+      "name": "Motif-driven match-cut montage",
+      "route": "hybrid",
+      "starter": "cinematic-title",
+      "requires_proof": false,
+      "requires_assets": true,
+      "hook": "A distinctive shape or spatial movement anchors the opening",
+      "beats": [
+        "Identify common motif",
+        "Match outgoing and incoming focus",
+        "Release motion and let subject read",
+        "Earned widest reveal",
+        "Optional intentional loop"
+      ],
+      "qa": "Check normalized focal point, scale, direction and exposure at each cut. Keep camera and action on same frame clock; actual approved recording or cleared sound only; avoid repeated placeholder clips and excessive flashes.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "pose-driven-character-story",
+      "name": "Pose-driven drawn character story",
+      "route": "code",
+      "starter": "cel-character-comedy",
+      "requires_proof": false,
+      "requires_assets": false,
+      "hook": "Show a visible intention or obstacle",
+      "beats": [
+        "Anticipation",
+        "Weight shift and action",
+        "Intermediate pose",
+        "Contact or failure",
+        "Visible reaction and hold"
+      ],
+      "qa": "Original key poses and rigging, grounded contacts, eye direction, purposeful holds, no slideshow disguised as acting. If dialogue, inspect actual mouth timing against approved speech.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "quiet-atmosphere-story",
+      "name": "Quiet atmospheric layered illustration",
+      "route": "code",
+      "starter": "watercolor-painterly",
+      "requires_proof": false,
+      "requires_assets": false,
+      "hook": "An image creates one meaningful unanswered question",
+      "beats": [
+        "Establish layered space",
+        "Slow motivated movement",
+        "Small sensory detail",
+        "Visual change",
+        "Quiet resolved hold"
+      ],
+      "qa": "Keep parallax, lighting, fabric and ground contact consistent; no rapid pose swaps or obligatory music. Silence is a valid creative choice.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "historical-viewpoint",
+      "name": "Evidence-led historical viewpoint",
+      "route": "code",
+      "starter": "ink-engraved-history",
+      "requires_proof": true,
+      "requires_assets": false,
+      "hook": "A concrete question about the past",
+      "beats": [
+        "Set the date and place",
+        "Ground the viewpoint in sourced context",
+        "Show a documented object or change",
+        "Distinguish interpretation",
+        "Close with context"
+      ],
+      "qa": "Verify sources and distinguish original illustration or fictional POV from real footage. Avoid unsupported first-person testimony, invented historical facts or dangerous detail.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "animated-comic-story",
+      "name": "Animated comic panel narrative",
+      "route": "code",
+      "starter": "comic-graphic-novel",
+      "requires_proof": false,
+      "requires_assets": false,
+      "hook": "An expressive panel sets a question",
+      "beats": [
+        "Set panel hierarchy",
+        "Reveal the next action",
+        "Use a purposeful panel transition",
+        "Resolve visually"
+      ],
+      "qa": "Native vertical composition, natural reading order, concise original text and visible action. Do not copy another comic's characters or frame layout.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "spatial-exploration",
+      "name": "Spatial journey or continuous reveal",
+      "route": "code",
+      "starter": "architectural-visualization",
+      "requires_proof": false,
+      "requires_assets": false,
+      "hook": "Begin close to a specific object or entrance",
+      "beats": [
+        "Orient viewer",
+        "Move through one meaningful space",
+        "Show scale through a stable reference",
+        "Reveal the destination",
+        "Hold"
+      ],
+      "qa": "Camera trajectory and focal object remain legible; avoid motion sickness and false architectural claims. Use original geometry or cleared sources.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "map-narrative",
+      "name": "Source-backed map narrative",
+      "route": "code",
+      "starter": "paper-atlas",
+      "requires_proof": true,
+      "requires_assets": false,
+      "hook": "Ask one geographic or market question",
+      "beats": [
+        "Place the viewer",
+        "Highlight relevant geography",
+        "Animate a sourced movement or relationship",
+        "Explain consequence",
+        "Close with evidence"
+      ],
+      "qa": "Use reliable dated maps and labels; no invented borders, statistics or movement. Recompose portrait, distinguish inference from fact.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
+    },
+    {
+      "id": "parameterized-brand-close",
+      "name": "Parameterized brand reveal and closing card",
+      "route": "code",
+      "starter": "minimal-brand",
+      "requires_proof": false,
+      "requires_assets": true,
+      "hook": "Transition from final idea into brand identity",
+      "beats": [
+        "Carry visual motif",
+        "Reveal approved mark",
+        "Hold one concise action or URL",
+        "End cleanly"
+      ],
+      "qa": "Use authorized brand assets, exact URL and clearable original audio or silence. Do not replace the video's substantive payoff; legibility and end hold must work at phone size.",
+      "disclosure": "Required whenever fictional, synthetic or materially altered presentation could mislead; preserve applicable disclosure.",
+      "audio": "Silent by default for code starters; audio for production must be supplied/approved and timed to actual runtime.",
+      "generation": "Not invoked by planner; deliberate separate authorization, budget, consent and provider qualification."
     }
   ]
 }
