@@ -42,3 +42,6 @@ Score the actual encoded pilot, never the existence of code:
 - Audio intelligibility, bed fit/continuity and intentional sound effects 25.
 - Brand close, export and cross-device playback 15.
 Hard fail: early/missing/wrong word, clipped text or overlaps proof, abrupt music seam, major sound-to-action error, masked voice, distorted/peaked output, unauthorized asset, wrong frame count, missing source provenance. No batch until one pilot is reviewed and accepted by the owner. Keep cue sheet, timing correction history, render settings, output QA and useful approved learning for the next run. Zero claims of guaranteed virality or approval from view counts alone.
+
+### Portable sound library (fresh-account production)
+Before choosing sound effects, read [Portable sound asset pack](SOUND-ASSET-PACK.md). Run `python tools/sfx_pack.py --out work/sfx` for 36 original local effects; use the generated assets.json for file metadata and transient offsets. No private Drive, extra user upload, or asset download is required. Audition before selecting, and build a separate original/cleared bed per the audio-first finishing guide. Gate final output on actual audible caption and sound-design review, not the existence of assets.
