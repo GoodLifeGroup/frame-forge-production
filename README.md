@@ -5,7 +5,7 @@ An account-independent, local-first code video production toolkit for original s
 **Start with [START_HERE.md](START_HERE.md).** AI assistants must also read [AGENTS.md](AGENTS.md). No login, private repository, previous conversation, external model, or paid provider is required to read or preview this source.
 
 - 46 executable original style starters in [Style Lab](stylelab/index.html), including editorial maps, collage, data visualization, documentary, kinetic typography, mechanical diagrams and tactile animation.
-- 10 audio-first [editorial routes](portable/VOICEOVER-EDITORIAL.md) and 26 [production format recipes](portable/FORMAT-PLAYBOOK.md).
+- 10 audio-first [editorial routes](portable/VOICEOVER-EDITORIAL.md) and 39 [production format recipes](portable/FORMAT-PLAYBOOK.md).
 - [Original film gallery](gallery.html), [studio](index.html), editable film JSON, matched takes, local video inspection and authored Blender scene scripts.
 - Typed render plan, frame-indexed timing, audio alignment, native encoding and review tools.
 
@@ -27,3 +27,7 @@ A starter demonstrates a technique, not a finished production. See [native rende
 Provide the public repository URL, a locally accessible or directly uploaded voiceover, and the job brief. For the first film: listen to the actual audio, verify script and word timings, design original visual storytelling, produce a full encoded master, review playback and revise. Wait for owner approval before batching. [Copy the reusable production prompt](PRODUCTION_PROMPT.md).
 
 This is a sanitized, independent public production distribution, not the private development master or its history. See [release policy](PUBLIC_RELEASE.md) and [rights](RIGHTS.md). Public readability does not grant an open-source license.
+
+## Resource-intake review candidate
+
+The [short-form routes and QA guide](portable/SHORT-FORM-ROUTES.md) expands planning to 39 original recipes (13 new routing recipes, not 13 new render engines). Existing 46 style starters remain unchanged. The expanded planner regression passed 305 cases on both source baselines; newly proposed routes still require individual finished production approval. This candidate does not replace the existing release checkpoint.
