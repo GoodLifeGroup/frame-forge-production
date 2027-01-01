@@ -21,3 +21,7 @@ Before choosing sound effects, read [Portable sound asset pack](portable/SOUND-A
 
 ## Universal direction
 For any video or no-voiceover format, use [MASTER_PRODUCTION_PROMPT.md](MASTER_PRODUCTION_PROMPT.md) as the baseline and append the specific brief. Apply [action-led direction](portable/ACTION-LED-DIRECTION.md) and the audio finishing workflow when appropriate.
+
+## Current production finishing standard
+
+Read [Long-form and short-form finish](portable/LONG-FORM-FINISH.md) before any new or revised video. Audit across-film shot reuse (distinct action, not cosmetic variations), use stable speech-locked captions and native landscape or portrait, preserve editable independent audio sources, deliver both full and no-music masters when a score is used, and use the approved brand closing profile (VSL default 5.5 s, shorts 3.5 s total). Technical tests are not real production acceptance.

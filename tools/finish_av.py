@@ -84,6 +84,14 @@ def ass_time(frame, fps):
     cs = (Fraction(frame*100, 1)/fps).__floor__()
     return f"{cs//360000}:{(cs//6000)%60:02}:{(cs//100)%60:02}.{cs%100:02}"
 
+def caption_filter(fps, filename="captions.ass"):
+    """Sample discrete ASS events 1/3 ms inside exposure; restore CFR PTS."""
+    fps = Fraction(fps)
+    require(12 <= fps <= 60, "unsupported frame rate")
+    a,b = fps.numerator,fps.denominator
+    return f"settb=1/{a*3000},setpts=N*{b*3000}+{a},ass={filename},settb={b}/{a},setpts=N"
+
+
 def srt_time(ms):
     n = round(ms)
     return f"{n//3600000:02}:{(n//60000)%60:02}:{(n//1000)%60:02},{n%1000:03}"
@@ -102,7 +110,10 @@ def plan(jobfile):
     require(track(vi, "audio") is None, "picture must be silent (export picture-only; avoid double mixing)")
     fps = Fraction(v["r_frame_rate"])
     require(fps == Fraction(v["avg_frame_rate"]) and 12 <= fps <= 60, "constant picture frame rate 12..60 required")
-    require(v["width"]*16 == v["height"]*9, "vertical 9:16 input required by this finishing profile")
+    wide = v["width"]*9 == v["height"]*16
+    require(wide or v["width"]*16 == v["height"]*9, "native 9:16 or 16:9 required")
+    style = j.get("caption_style", "landscape-progressive" if wide else "editorial-pop")
+    require((style == "landscape-progressive") if wide else (style in STYLES), "caption style must match native aspect")
     n = v.get("nb_frames")
     require(n and n != "N/A", "picture must have known frame count (CFR MP4)")
     n = int(n)
@@ -113,29 +124,28 @@ def plan(jobfile):
     cues = []
     prior_group = None
     spoken_group = []
-    prev_start, prev_frame = -1, -1
+    prev_start, prev_frame, prev_end = -1, -1, 0
     for index,w in enumerate(words):
         word = caption_safe(w["word"].strip())
         start = finite(w["start_ms"], 0, voice_ms, "word.start_ms")
         end = finite(w["end_ms"], start, voice_ms, "word.end_ms")
-        require(end > start and start > prev_start, "words must have increasing starts and positive duration")
+        require(end > start and start > prev_start and start >= prev_end, "words must have increasing starts and positive duration")
         frame = frame_at(start,fps)
         require(frame > prev_frame and frame < n, "two words share frame or exceed picture: correct timing/use higher FPS or deliberate phrase grouping")
         group = w.get("phrase_id")
         require(group is None or isinstance(group,(str,int)), "phrase_id must be string/integer")
         if group is not None and group == prior_group: spoken_group.append(word)
         else: spoken_group = [word]
-        require(len(spoken_group)<=3, "progressive phrase limit is three already-spoken words")
+        require(len(spoken_group)<=(10 if wide else 3), "progressive phrase exceeds profile limit")
         prior_group = group
         y = w.get("caption_y")
-        if y is not None: finite(y,350,1450,"caption_y")
+        if y is not None: finite(y,200 if wide else 350,1000 if wide else 1450,"caption_y")
         require(isinstance(w.get("emphasis",False),bool),"emphasis must be boolean")
         cues.append({"word":word,"display":" ".join(spoken_group),"emphasis":w.get("emphasis",False),"caption_y":y,
                      "start_ms":start,"end_ms":end,"frame":frame,"index":index})
-        prev_start,prev_frame = start,frame
-    style = j.get("caption_style","editorial-pop")
-    require(style in STYLES, "unknown caption style")
-    st = dict(STYLES[style])
+        prev_start,prev_frame,prev_end = start,frame,end
+    st = ({"font":"DejaVu Sans","size":56,"y":942,"outline":4,"shadow":1,"blur":0,"pop":False}
+          if wide else dict(STYLES[style]))
     if j.get("font"):
         require(j.get("font_substitution_review") is True, "font override requires explicit review")
         st["font"] = caption_safe(j["font"])
@@ -143,11 +153,23 @@ def plan(jobfile):
     hold = j.get("hold_through_pauses",True)
     require(isinstance(hold,bool),"hold_through_pauses must be boolean")
     # Silence after voice defaults to blank; only a deliberate hold can extend it.
-    last = j.get("final_hold_ms",0)
+    last = j.get("final_hold_ms", min(400,max(0,end_ms-cues[-1]["end_ms"])) if wide else 0)
     finite(last,0,max(0,end_ms-cues[-1]["end_ms"]),"final_hold_ms")
+    close = j.get("closing_start_frame", n)
+    require(type(close) is int and 0 < close <= n, "invalid closing start")
+    require(frame_at(cues[-1]["end_ms"],fps) <= close, "speech crosses closing start")
+    if wide:
+        for k,c in enumerate(cues):
+            if len(c["display"].split()) > 1:
+                require(c["caption_y"] == cues[k-1]["caption_y"], "landscape lane change mid-phrase")
+        require(all(c["caption_y"] is None or int(c["caption_y"])==c["caption_y"] for c in cues), "lane y must be integer")
     for k,c in enumerate(cues):
-        next_frame = cues[k+1]["frame"] if k+1<len(cues) else n
-        finish = next_frame if hold and k+1<len(cues) else min(next_frame,max(c["frame"]+1,frame_at(c["end_ms"]+(last if k+1==len(cues) else 0),fps)))
+        next_frame = cues[k+1]["frame"] if k+1<len(cues) else close
+        if hold and k+1<len(cues):
+            finish=next_frame if not wide else min(next_frame,max(c["frame"]+1,frame_at(c["end_ms"]+600,fps)))
+        else:
+            finish=min(next_frame,max(c["frame"]+1,frame_at(c["end_ms"]+(last if k+1==len(cues) else 0),fps)))
+        require(c["frame"]<finish<=close,"caption outside content")
         c["end_frame"] = finish
         c["actual_frame_ms"] = frame_ms(c["frame"],fps)
         c["quantization_ms"] = c["actual_frame_ms"]-c["start_ms"]
@@ -184,18 +206,48 @@ def plan(jobfile):
                         "rights_reference":e["asset"]["rights_reference"],"sha256":sha(p)})
     require(effects or str(j.get("no_sfx_reason","")).strip(),"provide purposeful effects or intentional no_sfx_reason")
     return {"picture":picture,"voice":voice,"voice_sha256":sha(voice),"fps":fps,"frames":n,
-            "duration_ms":end_ms,"voice_ms":voice_ms,"style":style,"style_params":st,"cues":cues,
+            "duration_ms":end_ms,"voice_ms":voice_ms,"wide":wide,"closing_start_frame":close,"style":style,"style_params":st,"cues":cues,
             "music":music,"sfx":effects,"voice_gain_db":finite(j.get("voice_gain_db",0),-12,12,"voice gain_db"),
             "status":"DRAFT_REQUIRES_AUDIBLE_ONSET_AND_FULL_PLAYBACK_QA"}
 
 def write_captions(p,out):
     fps, n, st = p["fps"],p["frames"],p["style_params"]
-    lines=["[Script Info]","ScriptType: v4.00+","PlayResX: 1080","PlayResY: 1920","WrapStyle: 2","ScaledBorderAndShadow: yes","",
+    wide = p.get("wide", False)
+    lines=["[Script Info]","ScriptType: v4.00+",f"PlayResX: {1920 if wide else 1080}",f"PlayResY: {1080 if wide else 1920}","WrapStyle: 2","ScaledBorderAndShadow: yes","",
            "[V4+ Styles]","Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
            f"Style: Main,{st['font']},{st['size']},&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,-1,0,0,0,100,100,0,0,1,{st['outline']},{st['shadow']},5,100,100,100,1",
            "","[Events]","Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
     srt,remotion=[],[]
     for c in p["cues"]:
+        if wide:
+            # Future glyphs are transparent, preserving prior word positions.
+            k=c["index"]; group_end=k+1
+            while group_end<len(p["cues"]) and len(p["cues"][group_end]["display"].split())>1:
+                group_end+=1
+            group_start=k-len(c["display"].split())+1
+            group=p["cues"][group_start:group_end]
+            tokens=[x["word"] for x in group]
+            require(len(" ".join(tokens))<=100,"landscape phrase too long; rebreak")
+            def fits(tokens):
+                return len(" ".join(tokens))*st["size"]*.80 <= 1560
+            split=len(tokens)
+            if not fits(tokens):
+                choices=[i for i in range(1,len(tokens)) if fits(tokens[:i]) and fits(tokens[i:])]
+                require(choices,"landscape phrase does not fit two lines; rebreak")
+                split=min(choices,key=lambda i:abs(len(" ".join(tokens[:i]))-len(" ".join(tokens[i:]))))
+            parts=[]
+            for i,x in enumerate(group):
+                if i: parts.append(r"\N" if i==split else " ")
+                if x["index"]==k+1: parts.append(r"{\alpha&HFF&}")
+                if x["index"]<=k and x["emphasis"]:
+                    parts.append(r"{\c&H0064D7F7&}"+x["word"]+r"{\c&H00FFFFFF&}")
+                else: parts.append(x["word"])
+            ypos=int(c["caption_y"] if c["caption_y"] is not None else st["y"])
+            fmt=r"\an2\pos(960,"+str(ypos)+")"
+            lines.append(f"Dialogue: 0,{ass_time(c['frame'],fps)},{ass_time(c['end_frame'],fps)},Main,,0,0,0,,{{{fmt}}}"+''.join(parts))
+            srt.append(f"{k+1}\n{srt_time(frame_ms(c['frame'],fps))} --> {srt_time(frame_ms(c['end_frame'],fps))}\n{c['display']}\n")
+            remotion.append({"text":(" " if k else "")+c["word"],"startMs":c["start_ms"],"endMs":c["end_ms"],"timestampMs":c["start_ms"],"confidence":None})
+            continue
         word=c["display"] if p["style"]=="editorial-progressive" else c["word"]
         # Conservative width estimate; final rendered frame inspection remains mandatory.
         size=min(st["size"],int(880/(max(1,len(word))*.72)))
@@ -217,10 +269,7 @@ def write_captions(p,out):
     (out/"captions.srt").write_text("\n".join(srt))
     (out/"captions.remotion.json").write_text(json.dumps(remotion,indent=2)+"\n")
 
-def render(p,out):
-    require(not (out/"finished.mp4").exists(),"output exists; make a new version directory")
-    out.mkdir(parents=True,exist_ok=True)
-    write_captions(p,out)
+def mix_audio(p,out,filename):
     total = p["duration_ms"]/1000
     exact_samples=round(total*RATE)
     args=["ffmpeg","-hide_banner","-loglevel","error","-y","-i",str(p["voice"])]
@@ -251,9 +300,16 @@ def render(p,out):
         filters.append(f"[fxbus][key{key}]sidechaincompress=threshold=0.04:ratio=3:attack=8:release=120:makeup=1[duckfx]")
         stems.append("[duckfx]")
     filters.append("".join(stems)+f"amix=inputs={len(stems)}:normalize=0:duration=first,alimiter=limit=0.85:level=0:latency=1,atrim=end_sample={exact_samples}[mix]")
-    run(args+["-filter_complex",";".join(filters),"-map","[mix]","-c:a","pcm_s24le",str(out/"mix.wav")])
+    run(args+["-filter_complex",";".join(filters),"-map","[mix]","-c:a","pcm_s24le",str(out/filename)])
+
+def render(p,out):
+    require(not (out/"finished.mp4").exists(),"output exists; make a new version directory")
+    out.mkdir(parents=True,exist_ok=True)
+    write_captions(p,out)
+    total=p["duration_ms"]/1000
+    mix_audio(p,out,"mix.wav")
     run(["ffmpeg","-hide_banner","-loglevel","error","-y","-i",str(p["picture"]),"-i",str(out/"mix.wav"),
-         "-vf","ass=captions.ass","-map","0:v:0","-map","1:a:0","-c:v","libx264","-crf","17","-pix_fmt","yuv420p",
+         "-vf",caption_filter(p["fps"]),"-r",str(p["fps"]),"-fps_mode","cfr","-map","0:v:0","-map","1:a:0","-c:v","libx264","-crf","17","-pix_fmt","yuv420p",
          "-c:a","aac","-b:a","256k","-movflags","+faststart","-frames:v",str(p["frames"]),str(out/"finished.mp4")],cwd=out)
     info=probe(out/"finished.mp4"); v=track(info,"video"); a=track(info,"audio")
     require(v and a and int(v["nb_frames"])==p["frames"] and Fraction(v["avg_frame_rate"])==p["fps"],"final frame count/fps mismatch")
@@ -269,6 +325,19 @@ def render(p,out):
             "measured_integrated_lufs":float(loud.group(1)) if loud else None,
             "requires_review":["actual audible word onsets both sides","caption layout and font","voice intelligibility","effect anchors and density","music fit/fades","phone playback and platform safe areas"]}
     report["peak_gate"]= bool(peak and float(peak.group(1))<=-1)
+    if p["music"]:
+        mix_audio({**p,"music":None},out,"mix-no-music.wav")
+        alternate=out/"finished-no-music.mp4"
+        run(["ffmpeg","-hide_banner","-loglevel","error","-n","-i",str(out/"finished.mp4"),"-i",str(out/"mix-no-music.wav"),"-map","0:v:0","-map","1:a:0","-c:v","copy","-c:a","aac","-b:a","256k","-movflags","+faststart",str(alternate)])
+        av=probe(alternate); vv=track(av,"video"); aa=track(av,"audio")
+        require(int(vv["nb_frames"])==p["frames"] and Fraction(vv["avg_frame_rate"])==p["fps"] and abs(duration(av,aa)-total)<.06,"alternate duration/frame mismatch")
+        run(["ffmpeg","-v","error","-i",str(alternate),"-f","null","-"])
+        _,alt_meter=run(["ffmpeg","-hide_banner","-nostats","-i",str(alternate),"-vn","-af","ebur128=peak=true","-f","null","-"])
+        alt_peak=re.search(r"Peak:\s*(-?[\d.]+) dBFS",alt_meter.rsplit("Summary:",1)[-1])
+        alt_loud=re.search(r"I:\s*(-?[\d.]+) LUFS",alt_meter.rsplit("Summary:",1)[-1])
+        report["no_music"]={"file":alternate.name,"frames":p["frames"],"video_stream_copied":True,"full_decode":True,"peak_gate":bool(alt_peak and float(alt_peak.group(1))<=-1),"integrated_lufs":float(alt_loud.group(1)) if alt_loud else None}
+    else:
+        report["no_music"]={"file":"finished.mp4","reason":"main intentionally contains no music"}
     (out/"qa.json").write_text(json.dumps(report,indent=2)+"\n")
     return report
 

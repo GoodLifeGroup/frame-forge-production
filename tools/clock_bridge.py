@@ -16,10 +16,12 @@ def require(ok, message):
         raise ValueError(message)
 
 
+MAX_SECONDS = 4 * 60 * 60
+
 def ms(seconds):
     require(type(seconds) in (int, float, Decimal), "expected numeric seconds")
     d = Decimal(str(seconds))
-    require(d.is_finite() and 0 <= d <= 600, "seconds outside 0..600")
+    require(d.is_finite() and 0 <= d <= MAX_SECONDS, "seconds outside 0..14400")
     # The downstream planner parses JSON numbers through float. Never round an
     # acoustic onset across a frame edge or silently reduce source precision.
     exact = Fraction(d) * 1000
@@ -34,7 +36,7 @@ def frame(milliseconds, fps):
     return math.ceil(Fraction(str(milliseconds)) * fps / 1000)
 
 
-def convert(words, script, duration_s, fps=30):
+def convert(words, script, duration_s, fps=30, *, landscape=False):
     rate = Fraction(str(fps))
     require(12 <= rate <= 60, "unsupported frame rate")
     require(isinstance(words, list) and words, "empty or invalid word list")
@@ -58,13 +60,13 @@ def convert(words, script, duration_s, fps=30):
                     "invalid phrase ID")
             note["phrase_id"] = group
         count = count + 1 if group is not None and group == prior_group else 1
-        require(count <= 3, "phrase exceeds three words")
+        require(count <= (10 if landscape else 3), "phrase exceeds profile word limit")
         if 'emphasis' in item:
             require(type(item['emphasis']) is bool, "emphasis must be boolean")
             note['emphasis'] = item['emphasis']
         if 'caption_y' in item:
             y = item['caption_y']
-            require(type(y) is int and 350 <= y <= 1450, "expected portrait integer y")
+            require(type(y) is int and ((200 <= y <= 1000) if landscape else (350 <= y <= 1450)), "expected integer y in native profile")
             note['caption_y'] = y
         prior_end, prior_group = b, group
         out.append(note)
@@ -72,6 +74,18 @@ def convert(words, script, duration_s, fps=30):
         frames.append(landing)
     require(spoken == script.split(), "transcript differs, including punctuation or case")
     return out, frames
+
+
+def signature_frames(format_kind, fps=30, duration_s=None):
+    """Default branded close length (not an instruction to always add one).
+    Owner/platform-specific briefs may override. Preserve reveal and extend hold.
+    """
+    require(format_kind in ("vsl", "short"), "choose vsl or short")
+    rate = Fraction(str(fps))
+    require(12 <= rate <= 60, "unsupported frame rate")
+    seconds = Fraction(str(duration_s if duration_s is not None else (5.5 if format_kind == "vsl" else 3.5)))
+    require(0 < seconds <= 15, "invalid signature duration")
+    return math.ceil(seconds*rate)
 
 
 def closing_window(*, content_end, voice_samples, sample_rate, caption_end,
@@ -96,10 +110,11 @@ def main():
     p.add_argument("destination", type=Path)
     p.add_argument("--duration-s", required=True, type=Decimal)
     p.add_argument("--fps", default="30")
+    p.add_argument("--landscape", action="store_true")
     args = p.parse_args()
     words = json.loads(args.seconds.read_text(encoding="utf-8"), parse_float=Decimal)
     result, onsets = convert(words, args.transcript.read_text(encoding="utf-8"),
-                             args.duration_s, args.fps)
+                             args.duration_s, args.fps, landscape=args.landscape)
     with args.destination.open("x", encoding="utf-8") as f:
         json.dump(result, f, indent=2, ensure_ascii=False, allow_nan=False)
         f.write("\n")

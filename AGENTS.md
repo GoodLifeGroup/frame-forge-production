@@ -18,3 +18,7 @@ Before choosing sound effects, read [Portable sound asset pack](portable/SOUND-A
 
 ## Integrated direction and timing
 Use the [universal production directive](MASTER_PRODUCTION_PROMPT.md) for any format. Read [action-led visual direction](portable/ACTION-LED-DIRECTION.md) when staging a story, mechanism, proof or decision. Use measured consequences and continuity; preserve intentional holds. The optional shot companion, word-clock bridge and movement scan are structural/diagnostic aids, not independent artistic approval. Do not treat the six-second synthetic study as a production template.
+
+## Current production finishing standard
+
+Read [Long-form and short-form finish](portable/LONG-FORM-FINISH.md) before any new or revised video. Audit across-film shot reuse (distinct action, not cosmetic variations), use stable speech-locked captions and native landscape or portrait, preserve editable independent audio sources, deliver both full and no-music masters when a score is used, and use the approved brand closing profile (VSL default 5.5 s, shorts 3.5 s total). Technical tests are not real production acceptance.

@@ -89,4 +89,33 @@ class AV(unittest.TestCase):
             root=Path(d);a=s.generate(root/"a");b=s.generate(root/"b")
             self.assertEqual(a,b);self.assertEqual(len(a),12)
             self.assertTrue(all(0<=x["peak_offset_ms"]<x["duration_ms"] for x in a))
+
+class Landscape(unittest.TestCase):
+    def test_wide_progressive(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);path,j=fixture(root)
+            f.run(["ffmpeg","-v","error","-y","-f","lavfi","-i","color=c=0x223344:s=640x360:r=30:d=3","-c:v","libx264","-pix_fmt","yuv420p",str(root/"picture.mp4")])
+            words=json.loads((root/"words.json").read_text())
+            for w in words:w["phrase_id"]="one"
+            (root/"words.json").write_text(json.dumps(words))
+            j["caption_style"]="landscape-progressive";j["closing_start_frame"]=78
+            path.write_text(json.dumps(j));p=f.plan(path);out=root/"out"
+            f.dump_plan(p,out);q=f.render(p,out)
+            self.assertTrue(q["no_music"]["full_decode"]);self.assertTrue(q["no_music"]["peak_gate"])
+            self.assertEqual(q["no_music"]["frames"],90)
+            self.assertEqual(f.sha(out/"mix.wav")==f.sha(out/"mix-no-music.wav"),False)
+            def frame(n,path=out/"finished.mp4"):
+                return f.subprocess.run(["ffmpeg","-v","error","-i",str(path),"-vf",f"select=eq(n\\,{n})","-frames:v","1","-f","rawvideo","-pix_fmt","gray","-"],capture_output=True,check=True).stdout
+            def ink(n):
+                return {i for i,v in enumerate(frame(n)) if v>180}
+            self.assertFalse(ink(6))
+            self.assertTrue(ink(7))
+            self.assertGreater(len(ink(28)),len(ink(7)))
+            self.assertGreater(len(ink(7)&ink(28))/len(ink(7)),.9)
+            self.assertFalse(ink(78))
+            self.assertEqual(frame(28),frame(28,out/"finished-no-music.mp4"))
+            words[1]["caption_y"]=800
+            (root/"words.json").write_text(json.dumps(words))
+            with self.assertRaises(ValueError):f.plan(path)
+
 if __name__=="__main__": unittest.main()

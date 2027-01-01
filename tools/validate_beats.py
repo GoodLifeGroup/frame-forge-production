@@ -72,7 +72,21 @@ def validate(rows, doc):
         event = number(beat, "decisive_frame")
         require(a <= event < b, f"{sid} event outside shot")
         lo, hi = extent(beat.get("caption_clearance"), height)
-        require(hi <= top or lo >= bottom, f"{sid} artwork conflicts with reserved lane")
+        overrides = beat.get("caption_lane_overrides", [])
+        require(isinstance(overrides,list),f"{sid} lane overrides must be list")
+        at=a
+        for lane in overrides:
+            require(isinstance(lane,dict),f"{sid} invalid lane override")
+            start,end=number(lane,"start_frame"),number(lane,"end_exclusive")
+            require(at<=start<end<=b,f"{sid} lane override overlaps or exceeds shot")
+            if start>at:
+                require(hi<=top or lo>=bottom,f"{sid} artwork crosses default lane in uncovered range")
+            ltop,lbottom=extent(lane,height)
+            require(hi<=ltop or lo>=lbottom,f"{sid} alternate lane conflicts with art")
+            words(lane,"reason")
+            at=end
+        if at<b:
+            require(hi <= top or lo >= bottom, f"{sid} artwork conflicts with reserved lane")
         require("planned_hold" in beat, f"{sid} declare planned_hold or null")
         hold = beat["planned_hold"]
         if hold is not None:

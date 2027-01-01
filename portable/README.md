@@ -15,3 +15,7 @@ python3 tools/voiceover_plan.py plan --intent compare --audio private/voiceover.
 The typed wrapper validates project timing and rights declarations, binds source and job hashes, checks media and holds unknown engines. It is not a sandbox. Review the source and run in an isolated worker. A rights declaration is not proof. No provider requests, paid calls or publication are performed.
 
 Use [Style Lab](STYLE-LAB.md), [production formats](FORMAT-PLAYBOOK.md), [voiceover editorial](VOICEOVER-EDITORIAL.md), [quality](QUALITY.md), [film workflow](../docs/WORKFLOW.md), and SHOT-LEDGER.csv. Keep inputs and generated outputs private. Verify the actual rendered work; obtain owner approval before batch production.
+
+## Current production finishing standard
+
+Read [Long-form and short-form finish](../portable/LONG-FORM-FINISH.md) before any new or revised video. Audit across-film shot reuse (distinct action, not cosmetic variations), use stable speech-locked captions and native landscape or portrait, preserve editable independent audio sources, deliver both full and no-music masters when a score is used, and use the approved brand closing profile (VSL default 5.5 s, shorts 3.5 s total). Technical tests are not real production acceptance.

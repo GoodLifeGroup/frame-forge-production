@@ -18,3 +18,7 @@ Hard holds: missing or uncertain rights; fabricated proof/quote/result; technica
 Minimum review: opening/middle/end, every shot start/mid/end plus adjacent frames; actual motion playback at 1x and frame stepping; portrait phone-size review; check voice against transcript and waveform + ears; native-size still; accessibility/essential text; independent comparison of worst transition before and after. Mark PASS/FAIL/BLOCKED/NOT RUN separately. A still sheet cannot establish performance, cadence, sound or physical mobile behavior.
 
 For motion-design development test one mechanism at a time: pose-to-pose timing, follow-through, parallax, camera path, stepped motion; compare same subject/frames. Require reason for every move. Preserve a still subject in a fast scene and a small motion in a quiet scene. Do not add 10 unrelated effects simply to make a film look expensive.
+
+## Current production finishing standard
+
+Read [Long-form and short-form finish](../portable/LONG-FORM-FINISH.md) before any new or revised video. Audit across-film shot reuse (distinct action, not cosmetic variations), use stable speech-locked captions and native landscape or portrait, preserve editable independent audio sources, deliver both full and no-music masters when a score is used, and use the approved brand closing profile (VSL default 5.5 s, shorts 3.5 s total). Technical tests are not real production acceptance.

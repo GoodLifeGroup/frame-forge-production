@@ -11,3 +11,7 @@ description: Direct, render, review and extend original multi-scene code-based v
 5. Run the typed plan, bounded draft, media verify and frame evidence commands from portable/README.md. If using alternate engines, preserve native editable source and produce the same evidence contract. Never send assets to a provider or spend credits by default.
 6. Review actual encoded shots before, during and after actions. Review full playback and audio separately; log issues, fix the most consequential one, then compare matched frames. Technical pass is not creative signoff. Apply portable/QUALITY.md.
 7. Return actual downloadable video/source, exact commands, hash receipts, limitations, and refreshed checkpoint. Leave branch/repo state explicit. Do not publish, push or share unless authorized.
+
+## Current production finishing standard
+
+Read [Long-form and short-form finish](../../portable/LONG-FORM-FINISH.md) before any new or revised video. Audit across-film shot reuse (distinct action, not cosmetic variations), use stable speech-locked captions and native landscape or portrait, preserve editable independent audio sources, deliver both full and no-music masters when a score is used, and use the approved brand closing profile (VSL default 5.5 s, shorts 3.5 s total). Technical tests are not real production acceptance.
