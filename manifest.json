@@ -11,16 +11,16 @@
       "sha256": "fb14546f8f1b655347761872dced7db2fe34333e9c79939f6d53546aba80f0d5"
     },
     "AGENTS.md": {
-      "bytes": 1784,
-      "sha256": "2cddcf139b262394a8602503cd5d1e4ea6f5c0cf4825fba245e850e1b6368006"
+      "sha256": "d2dba9937986fa7c589c9e61fd62c70640d3e32e60a46a3d15d2ec912bad8dbb",
+      "bytes": 2801
     },
     "CHECKPOINT.json": {
       "bytes": 263,
       "sha256": "40126c5a4698c5f3404666ace64ea136b7c42603dbcc201e45d53256742ec0a0"
     },
     "PRODUCTION_PROMPT.md": {
-      "bytes": 2808,
-      "sha256": "943dc1287c656f08c07038df94bcb41e2cbeff1fbf209a57ea43733ba882f8c8"
+      "sha256": "dc52011cbad085b7188b9264d000c408931eb53f5add5c0c054ce91596eec359",
+      "bytes": 3825
     },
     "PUBLIC_RELEASE.md": {
       "bytes": 1125,
@@ -35,8 +35,8 @@
       "sha256": "a036075a06bad29d1e58e7781e3c2dd32c5471bd015dd13f989bbaae93e767b2"
     },
     "START_HERE.md": {
-      "bytes": 2231,
-      "sha256": "56d422d7935a8899b9e62c588e8ea73aed5184c66c45bea174290beeeb44b792"
+      "sha256": "925222cc203ac90496f515a56d4ecd84e3ac2bcbf8f449c52f1e7ab9487ec485",
+      "bytes": 2478
     },
     "assets/README.md": {
       "bytes": 188,
@@ -845,6 +845,26 @@
     "portable/SHORT-FORM-ROUTES.md": {
       "bytes": 5574,
       "sha256": "0bfcc45c2f4079cca2571565eef39f74545e49a27de0b4ff37b3f12ca89935db"
+    },
+    "tools/finish_av.py": {
+      "sha256": "90fac6efee577c7467f60cf54c5f060c6af0b8fb5d39ac9ef44f8405639e9ddb",
+      "bytes": 17235
+    },
+    "tools/sfx_factory.py": {
+      "sha256": "375dd83c55888a3bf39bf12da0679ca078e94e4ad44d7d15e43c644a8ce84dae",
+      "bytes": 2838
+    },
+    "tests/test_finish_av.py": {
+      "sha256": "78e58785f6cb1082ed736b4c9e62495cbd526d695d004e04a6e2607fd6a4f1fd",
+      "bytes": 5637
+    },
+    "portable/AUDIO-CAPTION-FINISH.md": {
+      "sha256": "696f14d51860c0d6b91eb7c00c5dc13c54046fc10c1a82299b5b468c1cd78f65",
+      "bytes": 8220
+    },
+    "portable/av-finish.example.json": {
+      "sha256": "f399a8c279a7fd2e416643a680d71a11b01d96ad164fd4d935954d615c29ed76",
+      "bytes": 932
     }
   }
 }
