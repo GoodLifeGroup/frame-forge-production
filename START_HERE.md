@@ -15,3 +15,6 @@ The [short-form routes and QA guide](portable/SHORT-FORM-ROUTES.md) expands plan
 
 ### Narrated video finishing
 Required before final delivery: [Audio-first finishing](portable/AUDIO-CAPTION-FINISH.md). A silent picture is an intermediate; finish audio, music and corrected speech-locked captions, then inspect encoded playback.
+
+### Portable sound library (fresh-account production)
+Before choosing sound effects, read [Portable sound asset pack](portable/SOUND-ASSET-PACK.md). Run `python tools/sfx_pack.py --out work/sfx` for 36 original local effects; use the generated assets.json for file metadata and transient offsets. No private Drive, extra user upload, or asset download is required. Audition before selecting, and build a separate original/cleared bed per the audio-first finishing guide. Gate final output on actual audible caption and sound-design review, not the existence of assets.
