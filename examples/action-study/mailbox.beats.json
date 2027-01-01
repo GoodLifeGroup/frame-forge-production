@@ -1,0 +1,66 @@
+{
+  "frames": 180,
+  "height": 1920,
+  "reserved_lane": {"top": 1310, "bottom_exclusive": 1540},
+  "beats": [
+    {
+      "shot_id": "A01a",
+      "before": "The envelope hangs at an angle above the mailbox.",
+      "action": "Lift the paper and level it over the slot.",
+      "decisive_frame": 12,
+      "consequence": "Both corners extend past the opening as the paper descends.",
+      "continuity_anchor": "Gold seal and slot",
+      "sound_reason": "Silence gives the viewer time to predict the miss.",
+      "planned_hold": null,
+      "caption_clearance": {"top": 250, "bottom_exclusive": 1300}
+    },
+    {
+      "shot_id": "A01b",
+      "before": "The envelope meets the rim.",
+      "action": "Compress both corners against the rim and let them rebound.",
+      "decisive_frame": 34,
+      "consequence": "The window remains empty after a second, smaller bounce.",
+      "continuity_anchor": "Slot and rim marks",
+      "sound_reason": "The squash and red marks carry the impact silently.",
+      "planned_hold": null,
+      "caption_clearance": {"top": 350, "bottom_exclusive": 1300}
+    },
+    {
+      "shot_id": "A01c",
+      "before": "The envelope is still too wide.",
+      "action": "Lift and pivot the envelope until its short edge faces down.",
+      "decisive_frame": 102,
+      "consequence": "The short edge fits between the guides.",
+      "continuity_anchor": "Gold seal",
+      "sound_reason": "Keep the turn silent so its geometry explains the solution.",
+      "planned_hold": null,
+      "caption_clearance": {"top": 100, "bottom_exclusive": 1300}
+    },
+    {
+      "shot_id": "A01d",
+      "before": "The short edge approaches the opening.",
+      "action": "Slide the envelope through the slot behind the blue lip.",
+      "decisive_frame": 137,
+      "consequence": "The same gold seal appears behind the window.",
+      "continuity_anchor": "Gold seal and window",
+      "sound_reason": "The visible seal confirms passage without a sound cue.",
+      "planned_hold": null,
+      "caption_clearance": {"top": 150, "bottom_exclusive": 1300}
+    },
+    {
+      "shot_id": "A01e",
+      "before": "The envelope sits inside as the flag rises.",
+      "action": "Let the flag overshoot, settle and stay up.",
+      "decisive_frame": 152,
+      "consequence": "The check mark and delivered envelope are visible together.",
+      "continuity_anchor": "Gold seal and flag",
+      "sound_reason": "The raised flag closes the silent puzzle.",
+      "planned_hold": {
+        "start_frame": 166,
+        "end_exclusive": 180,
+        "reason": "Leave the final fourteen frames clear to read the outcome."
+      },
+      "caption_clearance": {"top": 400, "bottom_exclusive": 1300}
+    }
+  ]
+}
