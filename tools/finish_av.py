@@ -13,6 +13,7 @@ from pathlib import Path
 
 RATE = 48000
 RIGHTS = {"original", "licensed", "owner-approved"}
+PHRASE_STYLES = {"phrase-follow", "phrase-clean", "phrase-keyword"}
 STYLES = {
     # Original interpretation, not the canonical Rova preset/payload.
     "center-pop-inspired": {"font": "Inter ExtraBold", "size": 112, "y": 960, "outline": 3, "shadow": 2, "blur": 1.45, "pop": False},
@@ -113,7 +114,12 @@ def plan(jobfile):
     wide = v["width"]*9 == v["height"]*16
     require(wide or v["width"]*16 == v["height"]*9, "native 9:16 or 16:9 required")
     style = j.get("caption_style", "landscape-progressive" if wide else "editorial-pop")
-    require((style == "landscape-progressive") if wide else (style in STYLES), "caption style must match native aspect")
+    follow = style in PHRASE_STYLES
+    require(follow or ((style == "landscape-progressive") if wide else (style in STYLES)), "caption style must match native aspect")
+    read_ahead = j.get("caption_read_ahead", False)
+    require(type(read_ahead) is bool and (not read_ahead or style == "phrase-follow"), "read-ahead requires phrase-follow")
+    if read_ahead:
+        require(j.get("caption_read_ahead_review") is True, "read-ahead requires explicit phrase/spoiler review")
     n = v.get("nb_frames")
     require(n and n != "N/A", "picture must have known frame count (CFR MP4)")
     n = int(n)
@@ -127,6 +133,7 @@ def plan(jobfile):
     prev_start, prev_frame, prev_end = -1, -1, 0
     for index,w in enumerate(words):
         word = caption_safe(w["word"].strip())
+        if follow: require(len(word.split())==1, "stable phrase captions require individual word tokens")
         start = finite(w["start_ms"], 0, voice_ms, "word.start_ms")
         end = finite(w["end_ms"], start, voice_ms, "word.end_ms")
         require(end > start and start > prev_start and start >= prev_end, "words must have increasing starts and positive duration")
@@ -136,7 +143,7 @@ def plan(jobfile):
         require(group is None or isinstance(group,(str,int)), "phrase_id must be string/integer")
         if group is not None and group == prior_group: spoken_group.append(word)
         else: spoken_group = [word]
-        require(len(spoken_group)<=(10 if wide else 3), "progressive phrase exceeds profile limit")
+        require(len(spoken_group)<=(6 if follow else 10 if wide else 3), "progressive phrase exceeds profile limit")
         prior_group = group
         y = w.get("caption_y")
         if y is not None: finite(y,200 if wide else 350,1000 if wide else 1450,"caption_y")
@@ -145,7 +152,12 @@ def plan(jobfile):
                      "start_ms":start,"end_ms":end,"frame":frame,"index":index})
         prev_start,prev_frame,prev_end = start,frame,end
     st = ({"font":"DejaVu Sans","size":56,"y":942,"outline":4,"shadow":1,"blur":0,"pop":False}
-          if wide else dict(STYLES[style]))
+          if wide or follow else dict(STYLES[style]))
+    if follow:
+        # Fixed, role-specific typography in design coordinates. Existing defaults untouched.
+        size = (68 if wide else 76) if style=="phrase-follow" else (54 if wide else 66) if style=="phrase-clean" else (60 if wide else 72)
+        st = {"font":"DejaVu Sans","size":size,"y":945 if wide else 1370,
+              "outline":4 if wide else 5,"shadow":1,"blur":0,"pop":False}
     if j.get("font"):
         require(j.get("font_substitution_review") is True, "font override requires explicit review")
         st["font"] = caption_safe(j["font"])
@@ -158,7 +170,7 @@ def plan(jobfile):
     close = j.get("closing_start_frame", n)
     require(type(close) is int and 0 < close <= n, "invalid closing start")
     require(frame_at(cues[-1]["end_ms"],fps) <= close, "speech crosses closing start")
-    if wide:
+    if wide or follow:
         for k,c in enumerate(cues):
             if len(c["display"].split()) > 1:
                 require(c["caption_y"] == cues[k-1]["caption_y"], "landscape lane change mid-phrase")
@@ -166,7 +178,7 @@ def plan(jobfile):
     for k,c in enumerate(cues):
         next_frame = cues[k+1]["frame"] if k+1<len(cues) else close
         if hold and k+1<len(cues):
-            finish=next_frame if not wide else min(next_frame,max(c["frame"]+1,frame_at(c["end_ms"]+600,fps)))
+            finish=next_frame if not (wide or follow) else min(next_frame,max(c["frame"]+1,frame_at(c["end_ms"]+600,fps)))
         else:
             finish=min(next_frame,max(c["frame"]+1,frame_at(c["end_ms"]+(last if k+1==len(cues) else 0),fps)))
         require(c["frame"]<finish<=close,"caption outside content")
@@ -206,7 +218,7 @@ def plan(jobfile):
                         "rights_reference":e["asset"]["rights_reference"],"sha256":sha(p)})
     require(effects or str(j.get("no_sfx_reason","")).strip(),"provide purposeful effects or intentional no_sfx_reason")
     return {"picture":picture,"voice":voice,"voice_sha256":sha(voice),"fps":fps,"frames":n,
-            "duration_ms":end_ms,"voice_ms":voice_ms,"wide":wide,"closing_start_frame":close,"style":style,"style_params":st,"cues":cues,
+            "duration_ms":end_ms,"voice_ms":voice_ms,"wide":wide,"closing_start_frame":close,"style":style,"style_params":st,"cues":cues,"caption_read_ahead":read_ahead,
             "music":music,"sfx":effects,"voice_gain_db":finite(j.get("voice_gain_db",0),-12,12,"voice gain_db"),
             "status":"DRAFT_REQUIRES_AUDIBLE_ONSET_AND_FULL_PLAYBACK_QA"}
 
@@ -219,6 +231,40 @@ def write_captions(p,out):
            "","[Events]","Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
     srt,remotion=[],[]
     for c in p["cues"]:
+        if p["style"] in PHRASE_STYLES:
+            # Same line breaks, font size and glyph positions throughout.
+            # Only the active word changes color at measured onset.
+            k=c["index"]; group_start=k-len(c["display"].split())+1
+            group_end=k+1
+            while group_end<len(p["cues"]) and len(p["cues"][group_end]["display"].split())>1:
+                group_end+=1
+            group=p["cues"][group_start:group_end]
+            tokens=[x["word"] for x in group]
+            width=1560 if wide else 880
+            def fits(tokens):
+                return len(" ".join(tokens))*st["size"]*.80 <= width
+            split=len(tokens)
+            if not fits(tokens):
+                choices=[i for i in range(1,len(tokens)) if fits(tokens[:i]) and fits(tokens[i:])]
+                require(choices,"stable phrase exceeds two safe lines; rebreak phrase")
+                split=min(choices,key=lambda i:abs(len(" ".join(tokens[:i]))-len(" ".join(tokens[i:]))))
+            parts=[]
+            for i,x in enumerate(group):
+                if i: parts.append(r"\N" if i==split else " ")
+                if x["index"]>k and not p.get("caption_read_ahead",False):
+                    tag=r"{\alpha&HFF&\c&H00FFFFFF&}"
+                elif (p["style"]=="phrase-follow" and x["index"]==k) or (p["style"]=="phrase-keyword" and x["index"]<=k and x["emphasis"]):
+                    tag=r"{\alpha&H00&\c&H0085DFFF&}"
+                else:
+                    tag=r"{\alpha&H00&\c&H00FFFFFF&}"
+                parts.append(tag+x["word"])
+            ypos=int(c["caption_y"] if c["caption_y"] is not None else st["y"])
+            fmt=rf"\an2\pos({960 if wide else 540},{ypos})"
+            lines.append(f"Dialogue: 0,{ass_time(c['frame'],fps)},{ass_time(c['end_frame'],fps)},Main,,0,0,0,,{{{fmt}}}"+''.join(parts))
+            # Sidecar remains speech-locked even if visual read-ahead is approved.
+            srt.append(f"{k+1}\n{srt_time(frame_ms(c['frame'],fps))} --> {srt_time(frame_ms(c['end_frame'],fps))}\n{c['display']}\n")
+            remotion.append({"text":(" " if k else "")+c["word"],"startMs":c["start_ms"],"endMs":c["end_ms"],"timestampMs":c["start_ms"],"confidence":None})
+            continue
         if wide:
             # Future glyphs are transparent, preserving prior word positions.
             k=c["index"]; group_end=k+1

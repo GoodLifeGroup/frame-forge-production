@@ -47,3 +47,5 @@ Hard fail: early/missing/wrong word, clipped text or overlaps proof, abrupt musi
 Before choosing sound effects, read [Portable sound asset pack](SOUND-ASSET-PACK.md). Run `python tools/sfx_pack.py --out work/sfx` for 36 original local effects; use the generated assets.json for file metadata and transient offsets. No private Drive, extra user upload, or asset download is required. Audition before selecting, and build a separate original/cleared bed per the audio-first finishing guide. Gate final output on actual audible caption and sound-design review, not the existence of assets.
 
 For the complete current policy and long-form workflow, read [Long-form and short-form finish](LONG-FORM-FINISH.md). Output sources remain local; the finisher does not export independent processed stems, so retain the separate source voice, music, cue assets and plan. Check both output mixes independently.
+
+For the three new opt-in phrase treatments, read [Caption router](CAPTION-ROUTER.md) and [phrase-follow](PHRASE-FOLLOW.md). The established presets remain intact; review variants before using them in production.

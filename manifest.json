@@ -31,16 +31,16 @@
       "sha256": "a97ca60f4bf1495d933cc364dc2efdf69b1902a1821c4e5651596a019d93e92d"
     },
     "README.md": {
-      "bytes": 3610,
-      "sha256": "28833bad646482a9804d5c400e69d4d5da735e848fb6110f0798bffe95345d7d"
+      "bytes": 3910,
+      "sha256": "edd23f2554336e1b047388b689999eac641371b7b6524906a44fd24912ce6a2b"
     },
     "RIGHTS.md": {
       "bytes": 1723,
       "sha256": "a036075a06bad29d1e58e7781e3c2dd32c5471bd015dd13f989bbaae93e767b2"
     },
     "START_HERE.md": {
-      "bytes": 4161,
-      "sha256": "08d56064e808729892f2152d9d75fcfb01719f10e351297de56c182baf90baf7"
+      "bytes": 4370,
+      "sha256": "1d5bda03015d5c4fd0a4d5aee924bfe89eeef9e8f6195be282a00ba4d562a884"
     },
     "assets/README.md": {
       "bytes": 188,
@@ -539,8 +539,12 @@
       "sha256": "239d8e45f9bf2ece878da4596cfe3de03ed1e6e971f2dff75755fe9e427340a8"
     },
     "portable/AUDIO-CAPTION-FINISH.md": {
-      "bytes": 9377,
-      "sha256": "e735123171b7636179691132aff303605b94ac538cb9185c55fc26789c704be8"
+      "bytes": 9590,
+      "sha256": "0d604ee4bf8193c47cf591a0b98d011fd47c825a8bfd77539ab2a1eb77ecb0fa"
+    },
+    "portable/CAPTION-ROUTER.md": {
+      "bytes": 4055,
+      "sha256": "09df98bc77152f52785a5fbb939d7a1a65135ef4981b0f5ac67d934de7d2e82b"
     },
     "portable/FORMAT-PLAYBOOK.md": {
       "bytes": 5580,
@@ -549,6 +553,10 @@
     "portable/LONG-FORM-FINISH.md": {
       "bytes": 8712,
       "sha256": "6c810ee66aa351798351b3894150c56a805f402272a11e8dc4ecbe016fef4559"
+    },
+    "portable/PHRASE-FOLLOW.md": {
+      "bytes": 4083,
+      "sha256": "130b3d9b278ac1b8c445ecbbf76ee83a2f60a0375deff89353138257cc96861d"
     },
     "portable/QUALITY.md": {
       "bytes": 3084,
@@ -818,6 +826,14 @@
       "bytes": 3141,
       "sha256": "0692883c57d1ad6801384487ad3e3ee93e029523568ddd0bf51cad0288e0ef79"
     },
+    "tests/test_phrase_follow.py": {
+      "bytes": 2990,
+      "sha256": "a48a86ab3f04346ea7126d66b7e66c93bfedcaae2dfb4407d0567baea443478c"
+    },
+    "tests/test_phrase_variants.py": {
+      "bytes": 3010,
+      "sha256": "1337ad892364f636f2cc727fde1be05d2d6c272b1564131caf41a93e148e50f0"
+    },
     "tests/test_route_registry.py": {
       "bytes": 941,
       "sha256": "7acb214919e06f53c892cba723923d9e6ee97cdba16a049ef42fd9f235869784"
@@ -891,8 +907,8 @@
       "sha256": "ac382a56b2348d31e97c97e200e442d1fcce0f95a17fd23386f4a395f7f7a85b"
     },
     "tools/finish_av.py": {
-      "bytes": 22154,
-      "sha256": "9b21fc799e4ac5f60d7b31e19a662dc2483c44747da83cab7cb5930436fd34e4"
+      "bytes": 25393,
+      "sha256": "7459167b0eef76cca9d6ca438c0595643714ba1e46564b25cd4acdd4c72279e1"
     },
     "tools/forge.py": {
       "bytes": 10859,
