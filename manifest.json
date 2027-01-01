@@ -27,16 +27,16 @@
       "sha256": "61f2015816c2444e86380dc615c1c7c42368ecb4e4f8beeb2016dcb9409c4be5"
     },
     "README.md": {
-      "bytes": 2372,
-      "sha256": "63c2b116b927ef1ea219ba2832de5d5fbfb749ea52fba8e616e54baa6cb87ee6"
+      "bytes": 2833,
+      "sha256": "2b3f41bc48eed053582d9cfc10de4417b8af9b35e27877069d611962f4bba29d"
     },
     "RIGHTS.md": {
       "bytes": 1723,
       "sha256": "a036075a06bad29d1e58e7781e3c2dd32c5471bd015dd13f989bbaae93e767b2"
     },
     "START_HERE.md": {
-      "bytes": 1770,
-      "sha256": "c53689663823b60619a509fed3c811bfa722e0bee5a0d9a0969e55e1df22b78a"
+      "bytes": 2231,
+      "sha256": "56d422d7935a8899b9e62c588e8ea73aed5184c66c45bea174290beeeb44b792"
     },
     "assets/README.md": {
       "bytes": 188,
@@ -519,8 +519,8 @@
       "sha256": "98ff4f0e85840b963df8a3f3a6368724b6071c8b07964f51b2a4359a0559a025"
     },
     "portable/FORMAT-PLAYBOOK.md": {
-      "bytes": 5128,
-      "sha256": "8e9d4db0bd192d1daad7ef9c25f95c475f03764587c61d640075cf8900216786"
+      "bytes": 5580,
+      "sha256": "98949713d2020605f8aede7365e9e0a7cf18dfeb8a533ed7f31d4693064e7f8c"
     },
     "portable/QUALITY.md": {
       "bytes": 2553,
@@ -547,8 +547,8 @@
       "sha256": "3d4cce9c0e947b13171dcf0a20772488aa176f0c4c9ec06bc7bea736c155a0cc"
     },
     "portable/format-recipes.json": {
-      "bytes": 22093,
-      "sha256": "1f5fee644c8a76c5d92b753a2b1972c9af9d2bf7e5ce6ec9efdcc39be8ba6123"
+      "bytes": 35717,
+      "sha256": "c3a3307995f6af42d9b4775f9db4a97e5291e57dca8920da42f5f2151b98c30f"
     },
     "portable/job.schema.json": {
       "bytes": 972,
@@ -723,8 +723,8 @@
       "sha256": "3478e9b843035675ac8df086edea407dd94dc8f9f863b7ff5741d2dcad73f954"
     },
     "tests/format_plan.py": {
-      "bytes": 1204,
-      "sha256": "c6a3a10ae17dbd32230c2a3c2dc9c6f4defd45c321f6f20b7ef0cf12a21a6dbf"
+      "bytes": 2339,
+      "sha256": "945150c63f89ba265f25392732ad541eb4e06d81fe57ceebcfba26b7c01656b1"
     },
     "tests/portable.py": {
       "bytes": 1950,
@@ -841,6 +841,10 @@
     "verify.cjs": {
       "bytes": 2386,
       "sha256": "803be8802ec20a98dfcb39ca55074b17fc410f93cac9b5ef2ecd144d767cef6d"
+    },
+    "portable/SHORT-FORM-ROUTES.md": {
+      "bytes": 5574,
+      "sha256": "0bfcc45c2f4079cca2571565eef39f74545e49a27de0b4ff37b3f12ca89935db"
     }
   }
 }
