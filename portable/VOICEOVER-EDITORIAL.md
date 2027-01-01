@@ -1,6 +1,6 @@
-# Audio-first editorial production extension 
+# Audio-first editorial production extension
 
-This is a portable original production direction layer for narrated short films. Ten purpose-first recipes compose the existing 46 executable starters. They are not ten new rendering engines, commercial films, or replicas of named publishers. Reuse original motion-design principles, not protected artwork, exact graphics packages, music or sequences. The native engine and 26 production-format playbooks remain unchanged.
+This is a portable original production direction layer for narrated short films. Ten purpose-first recipes compose the existing 46 executable starters. They are not ten new rendering engines, commercial films, or replicas of named publishers. Reuse original motion-design principles, not protected artwork, exact graphics packages, music or sequences. The native engine remains unchanged; the reviewed registry now contains 39 production-format recipes, while the historical checkpoint preserves 26.
 
 ## First use
 
