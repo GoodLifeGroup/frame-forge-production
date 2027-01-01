@@ -1,0 +1,362 @@
+[
+  {
+    "path": "soft-click.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge deterministic nonmusical SFX factory, no external source",
+    "role": "click",
+    "duration_ms": 90.0,
+    "peak_offset_ms": 3.395833333333333,
+    "sha256": "13dd66fd8c23ac5e74adc6ee990fdac3646a1a86e10f4983a474e5bb64d41b72",
+    "recommended_start_gain_db": -20
+  },
+  {
+    "path": "dry-pop.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge deterministic nonmusical SFX factory, no external source",
+    "role": "pop",
+    "duration_ms": 120.0,
+    "peak_offset_ms": 5.0,
+    "sha256": "81a3bc2e4d3cbe43b74739539e803e5742fe276c02140f15d16e5546e7d83d49",
+    "recommended_start_gain_db": -20
+  },
+  {
+    "path": "paper-flick.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge deterministic nonmusical SFX factory, no external source",
+    "role": "paper",
+    "duration_ms": 290.0,
+    "peak_offset_ms": 145.47916666666666,
+    "sha256": "72f6774f0f4b93cb03ffd96e8c9c959dd08dd5f0a2e32f2d7e9ad53baf39a068",
+    "recommended_start_gain_db": -20
+  },
+  {
+    "path": "typing-tick.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge deterministic nonmusical SFX factory, no external source",
+    "role": "tick",
+    "duration_ms": 70.0,
+    "peak_offset_ms": 3.2916666666666665,
+    "sha256": "42d0f934f55386415bc28f11a8f6b329cef07a785dfb5bd1aed322ea83345f6b",
+    "recommended_start_gain_db": -20
+  },
+  {
+    "path": "short-whoosh.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge deterministic nonmusical SFX factory, no external source",
+    "role": "whoosh",
+    "duration_ms": 300.0,
+    "peak_offset_ms": 144.625,
+    "sha256": "062bf04bb3c374bf5743ee73d44748a8f1fdccceb759b271d016d55e477573c7",
+    "recommended_start_gain_db": -20
+  },
+  {
+    "path": "long-whoosh.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge deterministic nonmusical SFX factory, no external source",
+    "role": "whoosh",
+    "duration_ms": 700.0,
+    "peak_offset_ms": 384.7708333333333,
+    "sha256": "6491175b2688f1eadb94b0c0087db55809644d00a4b75c4b732f4af6d51df734",
+    "recommended_start_gain_db": -20
+  },
+  {
+    "path": "soft-impact.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge deterministic nonmusical SFX factory, no external source",
+    "role": "impact",
+    "duration_ms": 420.0,
+    "peak_offset_ms": 3.2291666666666665,
+    "sha256": "db34b4cfba904bf3227b5e0ad8b305c1b7e6614ec4522b38413d9ef75f113965",
+    "recommended_start_gain_db": -20
+  },
+  {
+    "path": "subtle-riser.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge deterministic nonmusical SFX factory, no external source",
+    "role": "rise",
+    "duration_ms": 710.0,
+    "peak_offset_ms": 688.1875,
+    "sha256": "0bbc6689dc879eb1a2c60ddb6e7ecb6e4a493e6e42f89831caf2bd34a6c524e2",
+    "recommended_start_gain_db": -20
+  },
+  {
+    "path": "confirmation-tap.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge deterministic nonmusical SFX factory, no external source",
+    "role": "confirm",
+    "duration_ms": 180.0,
+    "peak_offset_ms": 5.333333333333333,
+    "sha256": "ee6322966fab62f21a063fd97d2cb776dff00c826772063af0f13130c6c81f79",
+    "recommended_start_gain_db": -20
+  },
+  {
+    "path": "clock-tick.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge deterministic nonmusical SFX factory, no external source",
+    "role": "tick",
+    "duration_ms": 120.0,
+    "peak_offset_ms": 3.1875,
+    "sha256": "364947197646f7ff6908c4ed099e1b816660507dd7f291c38a6a0716d03f0515",
+    "recommended_start_gain_db": -20
+  },
+  {
+    "path": "paper-slide.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge deterministic nonmusical SFX factory, no external source",
+    "role": "paper",
+    "duration_ms": 470.0,
+    "peak_offset_ms": 232.27083333333334,
+    "sha256": "5246fecf670faab7a799c491d4f9cb271c9041f5f49c840335cd24aafb63de44",
+    "recommended_start_gain_db": -20
+  },
+  {
+    "path": "objection-thud.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge deterministic nonmusical SFX factory, no external source",
+    "role": "impact",
+    "duration_ms": 270.0,
+    "peak_offset_ms": 3.0208333333333335,
+    "sha256": "6902d0e9b08febf4dc1b84dd7d97ee5caaf4643e323c9a78f18228d53a9106c4",
+    "recommended_start_gain_db": -20
+  },
+  {
+    "path": "interface-toggle.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge original procedural nonmusical SFX pack; no external sources",
+    "role": "interface",
+    "duration_ms": 120.0,
+    "peak_offset_ms": 2.9791666666666665,
+    "sha256": "7af9f691e9096f115966c106b0bcf4986f998fcf5f9253d1209fbe96de1a9498",
+    "recommended_start_gain_db": -22
+  },
+  {
+    "path": "interface-select.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge original procedural nonmusical SFX pack; no external sources",
+    "role": "interface",
+    "duration_ms": 160.0,
+    "peak_offset_ms": 3.6875,
+    "sha256": "f02a23f0aa244a295f7f0f1de708846ddb18cb42e2e0f63a3627f02604fbe365",
+    "recommended_start_gain_db": -22
+  },
+  {
+    "path": "interface-disabled.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge original procedural nonmusical SFX pack; no external sources",
+    "role": "objection",
+    "duration_ms": 190.0,
+    "peak_offset_ms": 3.75,
+    "sha256": "dad2431cf6155c7179bb87b426ee41d4e647e09695da2af402e42e35c18e1aea",
+    "recommended_start_gain_db": -24
+  },
+  {
+    "path": "interface-notification.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge original procedural nonmusical SFX pack; no external sources",
+    "role": "confirmation",
+    "duration_ms": 250.0,
+    "peak_offset_ms": 3.8333333333333335,
+    "sha256": "41979e294d22293880fc86b13b3efada8bac68b453c89eccf4dc36f62fe47802",
+    "recommended_start_gain_db": -23
+  },
+  {
+    "path": "keyboard-single.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge original procedural nonmusical SFX pack; no external sources",
+    "role": "interface",
+    "duration_ms": 100.0,
+    "peak_offset_ms": 3.3958333333333335,
+    "sha256": "36a4b179d1266165f19a731f9368239afdb4664d0048a2990bd18d0fd848505a",
+    "recommended_start_gain_db": -25
+  },
+  {
+    "path": "cursor-scrub.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge original procedural nonmusical SFX pack; no external sources",
+    "role": "interface",
+    "duration_ms": 270.0,
+    "peak_offset_ms": 165.20833333333334,
+    "sha256": "b8454e51191dd4dda0b7206c7e382c1d4cab00f224c1b39a556507d2b232383d",
+    "recommended_start_gain_db": -26
+  },
+  {
+    "path": "paper-turn.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge original procedural nonmusical SFX pack; no external sources",
+    "role": "paper",
+    "duration_ms": 470.0,
+    "peak_offset_ms": 216.14583333333334,
+    "sha256": "08cbd3d5ae6ba525c7abdc826d99683fa07c10a653866e782e089d3b2fd7ec44",
+    "recommended_start_gain_db": -21
+  },
+  {
+    "path": "paper-tear.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge original procedural nonmusical SFX pack; no external sources",
+    "role": "paper",
+    "duration_ms": 260.0,
+    "peak_offset_ms": 88.22916666666667,
+    "sha256": "e8ef7dacfbbe1854c53f8d920b597b4e27499dbf157555bd3fd1fec5e1266a6f",
+    "recommended_start_gain_db": -23
+  },
+  {
+    "path": "paper-stamp.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge original procedural nonmusical SFX pack; no external sources",
+    "role": "proof",
+    "duration_ms": 260.0,
+    "peak_offset_ms": 5.916666666666667,
+    "sha256": "d53fe3fc63cb49f9e702865dd635a690b56025f934f043cd7df0adb4eedb6d76",
+    "recommended_start_gain_db": -22
+  },
+  {
+    "path": "pencil-sketch.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge original procedural nonmusical SFX pack; no external sources",
+    "role": "annotation",
+    "duration_ms": 520.0,
+    "peak_offset_ms": 248.85416666666666,
+    "sha256": "6443f00364fdebd5ed34326bcb19068a3cbcaf7754d3afd1812d0d0f5eae1de8",
+    "recommended_start_gain_db": -25
+  },
+  {
+    "path": "marker-stroke.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge original procedural nonmusical SFX pack; no external sources",
+    "role": "annotation",
+    "duration_ms": 380.0,
+    "peak_offset_ms": 161.41666666666666,
+    "sha256": "2656479e784c102689724a36793b84539c2e192ec17c672268020ba87912bff9",
+    "recommended_start_gain_db": -24
+  },
+  {
+    "path": "chalk-texture.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge original procedural nonmusical SFX pack; no external sources",
+    "role": "annotation",
+    "duration_ms": 420.0,
+    "peak_offset_ms": 190.33333333333334,
+    "sha256": "a3a44e5532864fd4b1e7f79f2fecef1041ff6162a0aadd61a96144505dad2763",
+    "recommended_start_gain_db": -26
+  },
+  {
+    "path": "airy-swipe.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge original procedural nonmusical SFX pack; no external sources",
+    "role": "transition",
+    "duration_ms": 340.0,
+    "peak_offset_ms": 174.70833333333334,
+    "sha256": "f45fabe9f509db561093c44a2d5551c58371dc3c32a42a289af1301632afd3e0",
+    "recommended_start_gain_db": -22
+  },
+  {
+    "path": "reverse-sweep.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge original procedural nonmusical SFX pack; no external sources",
+    "role": "anticipation",
+    "duration_ms": 640.0,
+    "peak_offset_ms": 595.1875,
+    "sha256": "f7fa7dec133123cc7bc1673a107fd6bc1d8bf86c5d7312beee7e557b5692bab6",
+    "recommended_start_gain_db": -24
+  },
+  {
+    "path": "cloth-swipe.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge original procedural nonmusical SFX pack; no external sources",
+    "role": "transition",
+    "duration_ms": 440.0,
+    "peak_offset_ms": 269.3125,
+    "sha256": "1b02494940abc2d7d42f77d9e96ea8adfb1c60ebdbd2deff4b7d77b6714e2a92",
+    "recommended_start_gain_db": -23
+  },
+  {
+    "path": "quick-wind.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge original procedural nonmusical SFX pack; no external sources",
+    "role": "transition",
+    "duration_ms": 160.0,
+    "peak_offset_ms": 74.64583333333333,
+    "sha256": "6682d3f01f7e8546cbaddaa0450d76c5e008e51cc1bd24fe2ce91f3db2c56b66",
+    "recommended_start_gain_db": -24
+  },
+  {
+    "path": "soft-low-hit.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge original procedural nonmusical SFX pack; no external sources",
+    "role": "reveal",
+    "duration_ms": 520.0,
+    "peak_offset_ms": 7.166666666666667,
+    "sha256": "94468a67a94b7125148ee63debbded5ef450a7132887d2aaaf61fbf3d706e1e5",
+    "recommended_start_gain_db": -22
+  },
+  {
+    "path": "muted-knock.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge original procedural nonmusical SFX pack; no external sources",
+    "role": "decision",
+    "duration_ms": 240.0,
+    "peak_offset_ms": 5.791666666666667,
+    "sha256": "a9d3f17fd323b6a4cfc482c57f3e3dfbe32226bd7d262dc3cdf5c4d8a4e0eb8a",
+    "recommended_start_gain_db": -23
+  },
+  {
+    "path": "wood-tap.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge original procedural nonmusical SFX pack; no external sources",
+    "role": "comparison",
+    "duration_ms": 180.0,
+    "peak_offset_ms": 3.6041666666666665,
+    "sha256": "cf99e609c808d7327259fa90dd8ab8d42a6a94b5417ab28cb8d12e914c822957",
+    "recommended_start_gain_db": -23
+  },
+  {
+    "path": "glass-tick.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge original procedural nonmusical SFX pack; no external sources",
+    "role": "proof",
+    "duration_ms": 240.0,
+    "peak_offset_ms": 3.4375,
+    "sha256": "fa1871f9d7103d7e94266d2f7f93b681411651484b36d50614f7b77a2d955d0e",
+    "recommended_start_gain_db": -26
+  },
+  {
+    "path": "data-drop.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge original procedural nonmusical SFX pack; no external sources",
+    "role": "reveal",
+    "duration_ms": 300.0,
+    "peak_offset_ms": 3.4791666666666665,
+    "sha256": "a3c938640c8aa719fbb9fc09e46d453f3b66a83b1232081317b4bd3b72c19b07",
+    "recommended_start_gain_db": -23
+  },
+  {
+    "path": "data-lock.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge original procedural nonmusical SFX pack; no external sources",
+    "role": "confirmation",
+    "duration_ms": 220.0,
+    "peak_offset_ms": 3.0,
+    "sha256": "8e18d13ffb0572f54c82709f7716c0761e506fbf25692ea433e46b7000dfc127",
+    "recommended_start_gain_db": -22
+  },
+  {
+    "path": "tension-breath.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge original procedural nonmusical SFX pack; no external sources",
+    "role": "anticipation",
+    "duration_ms": 900.0,
+    "peak_offset_ms": 538.8125,
+    "sha256": "46b4bb8c2cfaa389431cf464d8aa47b371c806d0ef676c7f02847e78494a21fa",
+    "recommended_start_gain_db": -28
+  },
+  {
+    "path": "final-soft-pulse.wav",
+    "rights": "original",
+    "rights_reference": "Frame Forge original procedural nonmusical SFX pack; no external sources",
+    "role": "brand-close",
+    "duration_ms": 440.0,
+    "peak_offset_ms": 7.020833333333333,
+    "sha256": "54e4cfbd23a2a1adad94c31a0149fbf8168c709ce1bf4f143a37e919d5f51405",
+    "recommended_start_gain_db": -25
+  }
+]
