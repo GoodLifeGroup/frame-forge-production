@@ -1,6 +1,6 @@
 # Production format playbook
 
-Choose the audience, outcome, proof obligation, and one motivating hook before a visual style. The [machine-readable recipe catalog](format-recipes.json) contains 26 original, adaptable production structures. These are not replications of named creators, news networks or studio characters. The planner takes self-attested inputs and reports holds, never authenticates claims or invokes a provider.
+Choose the audience, outcome, proof obligation, and one motivating hook before a visual style. The [machine-readable recipe catalog](format-recipes.json) contains 39 original, adaptable production structures. These are not replications of named creators, news networks or studio characters. The planner takes self-attested inputs and reports holds, never authenticates claims or invokes a provider.
 
 ```sh
 python3 tools/format_plan.py list
@@ -29,3 +29,7 @@ Code: select starter, design actual beats, make distinctive art, add project-spe
 - Rank/breakdown: disclose criteria and data sources; preserve readable presenter inset and board. Size the face for its role instead of defaulting to full-body or full-screen.
 - Retro, editorial/documentary and archival: period styling is not a license to fabricate news, impersonate broadcasters or misstate evidence. Source real archival imagery or use clear illustrative fiction.
 - Songs: storyboard to actual approved original/cleared recording. Do not fetch or reconstruct protected music; if original music is needed, use an authorized original composition workflow. Code samples remain silent.
+
+## Resource-intake review candidate
+
+The [short-form routes and QA guide](SHORT-FORM-ROUTES.md) expands planning to 39 original recipes (13 new routing recipes, not 13 new render engines). Existing 46 style starters remain unchanged. The expanded planner regression passed 305 cases on both source baselines; newly proposed routes still require individual finished production approval. This candidate does not replace the existing release checkpoint.
