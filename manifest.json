@@ -11,16 +11,16 @@
       "sha256": "fb14546f8f1b655347761872dced7db2fe34333e9c79939f6d53546aba80f0d5"
     },
     "AGENTS.md": {
-      "sha256": "d2dba9937986fa7c589c9e61fd62c70640d3e32e60a46a3d15d2ec912bad8dbb",
-      "bytes": 2801
+      "sha256": "837fa46139660dc5d2ca1b29e6c9ea52f43d837bc1c0fe27a8314f73249f2464",
+      "bytes": 3371
     },
     "CHECKPOINT.json": {
       "bytes": 263,
       "sha256": "40126c5a4698c5f3404666ace64ea136b7c42603dbcc201e45d53256742ec0a0"
     },
     "PRODUCTION_PROMPT.md": {
-      "sha256": "dc52011cbad085b7188b9264d000c408931eb53f5add5c0c054ce91596eec359",
-      "bytes": 3825
+      "sha256": "db3a5c9508106d7ce30a8db4ccea5f9afb920fb43dd0edd7a5c1d8a927315bf8",
+      "bytes": 4395
     },
     "PUBLIC_RELEASE.md": {
       "bytes": 1125,
@@ -35,8 +35,8 @@
       "sha256": "a036075a06bad29d1e58e7781e3c2dd32c5471bd015dd13f989bbaae93e767b2"
     },
     "START_HERE.md": {
-      "sha256": "925222cc203ac90496f515a56d4ecd84e3ac2bcbf8f449c52f1e7ab9487ec485",
-      "bytes": 2478
+      "sha256": "b68d0838081dbaea948fa9fc924d0a237e95433d0127c6b04c12f5266c65c742",
+      "bytes": 3048
     },
     "assets/README.md": {
       "bytes": 188,
@@ -859,12 +859,28 @@
       "bytes": 5637
     },
     "portable/AUDIO-CAPTION-FINISH.md": {
-      "sha256": "696f14d51860c0d6b91eb7c00c5dc13c54046fc10c1a82299b5b468c1cd78f65",
-      "bytes": 8220
+      "sha256": "5365d3ee12a6b84b3f326c1fa0241df5cedd935c20bcd1162dc55cc85888b038",
+      "bytes": 8781
     },
     "portable/av-finish.example.json": {
       "sha256": "f399a8c279a7fd2e416643a680d71a11b01d96ad164fd4d935954d615c29ed76",
       "bytes": 932
+    },
+    "tools/sfx_pack.py": {
+      "sha256": "dc27a9906191d0b047586d7213218e8dcc0b50a2586a52d40e417229a0a65529",
+      "bytes": 5829
+    },
+    "tests/test_sfx_pack.py": {
+      "sha256": "26aa4b5618a36e8792ca7c9a0312aa7300f28f343166465a7f433f6c31964ec2",
+      "bytes": 1631
+    },
+    "portable/sfx-pack-catalog.json": {
+      "sha256": "8a25c63e5874c93ef75482d3fa0dbe06789202d0a5f416353f0b40494d94691f",
+      "bytes": 13414
+    },
+    "portable/SOUND-ASSET-PACK.md": {
+      "sha256": "130a5e39957623d9ee864320bad0e41f68bd3b19a7871c8624cfa732a17f9454",
+      "bytes": 3741
     }
   }
 }
