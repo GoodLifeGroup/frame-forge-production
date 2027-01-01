@@ -1,0 +1,6 @@
+shot_id,start_frame,end_exclusive,viewer_question,change_in_knowledge_or_feeling,subject_action,screen_direction,camera_reason,continuity_anchor,voice_word_or_sound,claim_source,rights_status,portrait_adjustment,acceptance,review_state
+A01a,0,33,Will it fit?,The envelope approaches a visibly narrower slot,Lift then descend,down,Follow the approach,Gold seal and slot,silent,synthetic,original,Keep both outer corners on screen,Compare widths without text,pending
+A01b,33,55,Why did it stop?,Both corners strike the rim,Compress and rebound,up then down,Preserve contact,Slot and rim marks,silent,synthetic,original,Red marks clear the blue rim,Nothing enters the window,pending
+A01c,55,111,What if it turns?,The narrow edge can pass,Lift and rotate,clockwise,Pull back for turn,Gold seal,silent,synthetic,original,Retain space around corners,Same object turns and aligns,pending
+A01d,111,145,Does it go through?,Paper disappears behind the lip,Insert and reveal through window,down,Stay on contact,Gold seal and window,silent,synthetic,original,Leave lower caption lane blank,Paper clears the slot,pending
+A01e,145,180,Did it arrive?,A raised flag confirms the outcome,Settle and hold,up,Keep window and flag together,Gold seal and flag,silent,synthetic,original,Flag stays in the upper right safe zone,Last fourteen frames match,pending
