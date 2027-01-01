@@ -1,10 +1,14 @@
 # Start here
 
 1. Read [AGENTS.md](AGENTS.md), [production prompt](PRODUCTION_PROMPT.md), [checkpoint](CHECKPOINT.json), and [rights](RIGHTS.md). Verify exact checkout and available execution tools; never assume previous account context.
-2. Read [audio-first editorial](portable/VOICEOVER-EDITORIAL.md) and select from [10 routes](portable/editorial-recipes.json), [46 starters](portable/styles.json), or [26 format recipes](portable/format-recipes.json). For editorial explainers prioritize visual evidence, anchored comparisons, layered editorial illustration, purposeful motion and legible data.
+2. Read [audio-first editorial](portable/VOICEOVER-EDITORIAL.md) and select from [10 routes](portable/editorial-recipes.json), [46 starters](portable/styles.json), or [39 format recipes](portable/format-recipes.json). For editorial explainers prioritize visual evidence, anchored comparisons, layered editorial illustration, purposeful motion and legible data.
 3. Inspect [Style Lab](stylelab/index.html), [source films](gallery.html) and [director kit](skills/README.md). Build original subject-specific scenes rather than swapping words into a starter.
 4. Use the uploaded voiceover as timing authority. Keep private audio, scripts, model weights and actual client data outside Git (e.g. private/). Verify full decoding, speech, word timing, exact visual clock and rights. Do not replace narration by default.
 5. Run [preflight](docs/RENDER.md), plan and render locally, then validate the actual encoded file. Inspect at normal speed and frame-by-frame around boundaries; fix defects. No fabricated proof, real-world claims or performance predictions.
 6. Return one complete finished pilot, native editable source, caption/timing files, exact reproducible commands and honest quality review. A human approves before batching or any publication. Do not push inputs or outputs to a repository.
 
 Only the code and synthetic examples are supplied here. Read the user's direct brief for business, audience, brand and offer facts. If the recording or essential evidence cannot be accessed, identify the blocker rather than inventing it.
+
+## Resource-intake review candidate
+
+The [short-form routes and QA guide](portable/SHORT-FORM-ROUTES.md) expands planning to 39 original recipes (13 new routing recipes, not 13 new render engines). Existing 46 style starters remain unchanged. The expanded planner regression passed 305 cases on both source baselines; newly proposed routes still require individual finished production approval. This candidate does not replace the existing release checkpoint.
