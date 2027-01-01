@@ -31,3 +31,7 @@ This is a sanitized, independent public production distribution, not the private
 ## Resource-intake review candidate
 
 The [short-form routes and QA guide](portable/SHORT-FORM-ROUTES.md) expands planning to 39 original recipes (13 new routing recipes, not 13 new render engines). Existing 46 style starters remain unchanged. The expanded planner regression passed 305 cases on both source baselines; newly proposed routes still require individual finished production approval. This candidate does not replace the existing release checkpoint.
+
+## Integrated production and offline handoff
+
+Use [MASTER_PRODUCTION_PROMPT.md](MASTER_PRODUCTION_PROMPT.md) plus the project brief and supplied uploads. The [action-led production guide](portable/ACTION-LED-DIRECTION.md) includes a runnable original six-second motion example, optional shot beat validation, precise timing bridge, and low-change diagnostics alongside the audio and caption workflow. The [sound asset pack](portable/SOUND-ASSET-PACK.md) generates 36 original effects without external assets. Historical checkpoint counts remain preserved; the current manifest and exact registry checks are authoritative for this source. If an AI cannot access GitHub, provide a source-only archive of the same revision. No private source or generated client media is needed.
