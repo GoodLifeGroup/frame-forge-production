@@ -15,3 +15,6 @@ Read [Audio-first finishing](portable/AUDIO-CAPTION-FINISH.md) before producing 
 
 ### Portable sound library (fresh-account production)
 Before choosing sound effects, read [Portable sound asset pack](portable/SOUND-ASSET-PACK.md). Run `python tools/sfx_pack.py --out work/sfx` for 36 original local effects; use the generated assets.json for file metadata and transient offsets. No private Drive, extra user upload, or asset download is required. Audition before selecting, and build a separate original/cleared bed per the audio-first finishing guide. Gate final output on actual audible caption and sound-design review, not the existence of assets.
+
+## Integrated direction and timing
+Use the [universal production directive](MASTER_PRODUCTION_PROMPT.md) for any format. Read [action-led visual direction](portable/ACTION-LED-DIRECTION.md) when staging a story, mechanism, proof or decision. Use measured consequences and continuity; preserve intentional holds. The optional shot companion, word-clock bridge and movement scan are structural/diagnostic aids, not independent artistic approval. Do not treat the six-second synthetic study as a production template.
