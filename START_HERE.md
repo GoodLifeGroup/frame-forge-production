@@ -18,3 +18,6 @@ Required before final delivery: [Audio-first finishing](portable/AUDIO-CAPTION-F
 
 ### Portable sound library (fresh-account production)
 Before choosing sound effects, read [Portable sound asset pack](portable/SOUND-ASSET-PACK.md). Run `python tools/sfx_pack.py --out work/sfx` for 36 original local effects; use the generated assets.json for file metadata and transient offsets. No private Drive, extra user upload, or asset download is required. Audition before selecting, and build a separate original/cleared bed per the audio-first finishing guide. Gate final output on actual audible caption and sound-design review, not the existence of assets.
+
+## Current integrated production release
+Read [the universal production prompt](MASTER_PRODUCTION_PROMPT.md) and [action-led directing and timing](portable/ACTION-LED-DIRECTION.md). The reviewed inventory is 46 starters, 39 planning formats, 10 editorial routes, five captions and 36 original locally generated SFX. The historical CHECKPOINT.json describes the older 26-format baseline; do not downgrade the reviewed registry to match it. The current manifest pins the actual source. Run the expanded preflight before production, including audio and visual integration checks.
