@@ -25,6 +25,7 @@ for s,e in expected.items():
 styles=json.loads((root/'portable/styles.json').read_text())['profiles']
 assert len(styles)==46 and len({s['id'] for s in styles})==46
 for s in styles:assert (root/s['starter']['project']).is_file()
-for name,n in [('format-recipes',26),('editorial-recipes',10)]:
- recipes=json.loads((root/f'portable/{name}.json').read_text())['recipes'];assert len(recipes)==n
-print(json.dumps({'status':'PASS','tracked_files':len(paths),'source_bytes':sum(e['bytes'] for e in expected.values()),'styles':46,'formats':26,'editorial_routes':10,'binary_files':0}))
+sys.path.insert(0,str(root/'tools'))
+from check_route_registry import check
+counts=check(root)
+print(json.dumps({'status':'PASS','tracked_files':len(paths),'source_bytes':sum(e['bytes'] for e in expected.values()),'styles':len(styles),'formats':counts['format'],'editorial_routes':counts['editorial'],'binary_files':0}))
