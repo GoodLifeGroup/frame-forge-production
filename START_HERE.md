@@ -12,3 +12,6 @@ Only the code and synthetic examples are supplied here. Read the user's direct b
 ## Resource-intake review candidate
 
 The [short-form routes and QA guide](portable/SHORT-FORM-ROUTES.md) expands planning to 39 original recipes (13 new routing recipes, not 13 new render engines). Existing 46 style starters remain unchanged. The expanded planner regression passed 305 cases on both source baselines; newly proposed routes still require individual finished production approval. This candidate does not replace the existing release checkpoint.
+
+### Narrated video finishing
+Required before final delivery: [Audio-first finishing](portable/AUDIO-CAPTION-FINISH.md). A silent picture is an intermediate; finish audio, music and corrected speech-locked captions, then inspect encoded playback.
