@@ -3,7 +3,7 @@ name: scene-direction
 description: Direct an original sequence across multiple illustrated or Blender scenes, verify visual continuity and render a portable film.
 ---
 
-Read docs/STORY.md. Pick a visual question and a payoff. Write the dramatic action as verbs. Keep references, IDs and any fictional context in production notes. Exclude generic disclaimers, scene numbers, progress bars, labels for the audience segment and template branding from the picture. Keep necessary factual context and integral story information. Use no unsupported testimonial, result or implied consent.
+Read docs/STORY.md. For new shorts, apply portable/ACTION-LED-DIRECTION.md standard 1.1 and the required tools/direct_short.py plan/review contract. Use a new per-project procedure for unfamiliar references; preserve the approved caption implementation. Pick a visual question and a payoff. Write the dramatic action as verbs. Keep references, IDs and any fictional context in production notes. Exclude generic disclaimers, scene numbers, progress bars, labels for the audience segment and template branding from the picture. Keep necessary factual context and integral story information. Use no unsupported testimonial, result or implied consent.
 
 1. Block a first image the viewer can read without sound. Give every cut a change of knowledge, scale, direction or consequence. Let one action cross a cut. Avoid interrupting a reaction just because the other shots are shorter.
 2. Draw the principal silhouette and its contact points. A moving vehicle needs rotating wheels, suspension response and ground contact. A character needs a readable eyeline, a change in intention and a delayed secondary motion. A product needs material separation under moving light.

@@ -1,5 +1,7 @@
 # Portable production
 
+New shorts require [short direction standard 1.1](ACTION-LED-DIRECTION.md); initialize with `python3 tools/direct_short.py init private/direction.json`, validate with `plan`, and bind the actual review receipt with `review`.
+
 Read [START_HERE](../START_HERE.md). Every style profile has a runnable original starter; not every preferred production engine is integrated. Native styles, manual-native scene builders, candidate engines and hybrid formats remain distinct.
 
 ```sh

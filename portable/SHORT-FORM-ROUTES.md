@@ -2,6 +2,8 @@
 
 This supplement extends the existing 46 local silent style starters and the format planner from 26 to 39 recipes. A recipe is an editable production plan, not a new renderer, character engine, native actor, finished film, performance claim or authorization. The original style starters and editorial routes remain unchanged.
 
+Apply [short direction standard 1.1](ACTION-LED-DIRECTION.md) to all new shorts. Format recipes are suggestions for communication jobs, not fixed sequences; build a per-job procedure from the audience, script, evidence, and semantic triggers.
+
 ## Pick a structure by communication job
 
 | Job | Format planner ID | Starting technique |

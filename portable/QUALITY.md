@@ -15,6 +15,8 @@ A technical PASS is necessary, never sufficient. Use this rubric as a review aid
 
 Hard holds: missing or uncertain rights; fabricated proof/quote/result; technical decode failure; visible obstruction or clipping that makes essential content unreadable; voice mismatch or timing; source not recoverable; absent mandatory disclosure. Do not turn scores into promises. Test commercial outcomes separately after a permitted real test.
 
+New shorts require [short direction standard 1.1](ACTION-LED-DIRECTION.md) and the verified direction plan plus review receipt. Preserve approved caption bytes for picture-only revisions, re-align new audio, and review clean picture with essential evidence retained. A title-card negative control must be rejected; intentional reading holds must not be penalized.
+
 Minimum review: opening/middle/end, every shot start/mid/end plus adjacent frames; actual motion playback at 1x and frame stepping; portrait phone-size review; check voice against transcript and waveform + ears; native-size still; accessibility/essential text; independent comparison of worst transition before and after. Mark PASS/FAIL/BLOCKED/NOT RUN separately. A still sheet cannot establish performance, cadence, sound or physical mobile behavior.
 
 For motion-design development test one mechanism at a time: pose-to-pose timing, follow-through, parallax, camera path, stepped motion; compare same subject/frames. Require reason for every move. Preserve a still subject in a fast scene and a small motion in a quiet scene. Do not add 10 unrelated effects simply to make a film look expensive.

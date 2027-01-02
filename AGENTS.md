@@ -9,6 +9,9 @@
 - Produce one owner-reviewed pilot before batches. Explicitly identify unresolved limitations; do not claim 100/100 from automated tests alone.
 - For a reusable source improvement, return sanitized original code/tests/docs separately; do not push without authorization. Be careful with dependency changes and rights notices.
 
+## Required short-form visual direction
+For every newly authored short use [short direction standard 1.1](portable/ACTION-LED-DIRECTION.md) and tools/direct_short.py init/plan/review. Record visual questions, consequences, semantic timing, intentional holds and exact payoff locations. Review muted clean picture separately from final captioned video. Preserve approved subtitles and use actual playback and owner approval before batch. This is an additive requirement for new shorts; historical workflows remain valid.
+
 ## Required audio/caption finishing pass for narrated shorts
 
 Read [Audio-first finishing](portable/AUDIO-CAPTION-FINISH.md) before producing a narrated short. A picture-only visual render is not the final deliverable. Use the uploaded narration as timing authority, transcribe and correct audible onsets, create a semantic sound-cue sheet, audition original/cleared music and effects, render a separate narration-first mix and speech-locked captions using tools/finish_av.py (or equivalent verified implementation). Generate original local effects with tools/sfx_factory.py when no cleared SFX library is accessible. No unlicensed music, no blind timings, no default silence, no universal pop on every word. Explicitly document intentional silence if necessary. Run the offline tests, inspect actual playback and both sides of word entrances, check phone-safe layout and audio, and obtain owner approval of one finished pilot before batch work. The JSON/renderer is a draft QA aid, not automatic creative approval.

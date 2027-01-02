@@ -1,0 +1,61 @@
+{
+  "direction_version": "1.1",
+  "fps": 30,
+  "content_frames": 360,
+  "audience": "General audience",
+  "promise": "See which of two fictional quantities is larger.",
+  "visual_thesis": "Two marked measures reveal their difference accurately.",
+  "dominant_route": "quiet factual comparison",
+  "caption_policy": "preserve-approved",
+  "openings": [
+    {
+      "id": "A",
+      "first_image": "Two physical bars on one scale",
+      "question": "Which is larger?",
+      "stakes": "Compare equal units",
+      "visible_event": "Bars appear side by side",
+      "why": "Correct comparison"
+    },
+    {
+      "id": "B",
+      "first_image": "The shorter bar placed against a ruler",
+      "question": "How far short is it?",
+      "stakes": "Measure the gap",
+      "visible_event": "Ruler stops at the shorter mark",
+      "why": "Start with precision"
+    }
+  ],
+  "chosen_opening": "A",
+  "selection_reason": "Both bars share one origin and unit.",
+  "reference_analysis": [],
+  "history": [],
+  "shots": [
+    {
+      "shot_id": "Q",
+      "start_frame": 0,
+      "end_exclusive": 360,
+      "composition": "evidence",
+      "function": "evidence",
+      "source_id": "two-bars",
+      "before": "Two bars marked 4 and 6",
+      "visible_action": "Identify same origin and difference on a shared ruler",
+      "consequence": "Two-unit difference is visible",
+      "expected_next": "Difference is answered",
+      "camera_reason": "Reveal Two-unit difference is visible",
+      "continuity_anchor": "a blue parcel and loading bench",
+      "semantic_trigger": "illustrative comparison",
+      "viewer_change": "Two-unit difference is visible",
+      "asset_rights": "original",
+      "decisive_frame": 180,
+      "payoff_shot": "Q",
+      "payoff_frame": 180,
+      "hold": {
+        "start_frame": 180,
+        "end_exclusive": 360,
+        "reason": "Read stable label, equal units and exact two-unit difference."
+      },
+      "essential_evidence": true,
+      "visible_in_clean_pass": true
+    }
+  ]
+}

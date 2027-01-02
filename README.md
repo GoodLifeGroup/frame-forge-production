@@ -22,6 +22,10 @@ python3 tools/voiceover_plan.py list
 
 A starter demonstrates a technique, not a finished production. See [native rendering](docs/RENDER.md), [audio workflow](docs/WORKFLOW.md), [quality rubric](portable/QUALITY.md), and [portable commands](portable/README.md).
 
+## Short-form direction 1.1 (review candidate)
+
+New short productions follow [the action-led director standard](portable/ACTION-LED-DIRECTION.md) and the executable direction plan and review contract. Prioritize observable meaning and earned payoff, not a rigid slide sequence. Existing subtitle and rendering paths are unchanged. The included synthetic metadata fixtures qualify plan checks, not artistic output. Real pilot review is still required.
+
 ## One-video pilot
 
 Provide the public repository URL, a locally accessible or directly uploaded voiceover, and the job brief. For the first film: listen to the actual audio, verify script and word timings, design original visual storytelling, produce a full encoded master, review playback and revise. Wait for owner approval before batching. [Copy the reusable production prompt](PRODUCTION_PROMPT.md).

@@ -1,0 +1,25 @@
+{
+  "plan_sha256": "",
+  "captioned_master": "",
+  "clean_picture": "",
+  "weak_before": "",
+  "weak_after": "",
+  "approved_captions": "",
+  "candidate_captions": "",
+  "reviewer_role": "self",
+  "flag_resolutions": {},
+  "checks": {
+    "first_image": {"status": "NOT_RUN", "observation": ""},
+    "anticipation": {"status": "NOT_RUN", "observation": ""},
+    "visual_consequence": {"status": "NOT_RUN", "observation": ""},
+    "picture_only": {"status": "NOT_RUN", "observation": ""},
+    "quiet_holds": {"status": "NOT_RUN", "observation": ""},
+    "composition": {"status": "NOT_RUN", "observation": ""},
+    "caption_lock": {"status": "NOT_RUN", "observation": ""},
+    "audio_clock": {"status": "NOT_RUN", "observation": ""},
+    "truth_rights": {"status": "NOT_RUN", "observation": ""},
+    "actual_playback": {"status": "NOT_RUN", "observation": ""},
+    "phone_scale": {"status": "NOT_RUN", "observation": ""},
+    "weakest_revision": {"status": "NOT_RUN", "observation": ""}
+  }
+}

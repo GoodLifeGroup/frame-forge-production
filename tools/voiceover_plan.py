@@ -89,7 +89,8 @@ def plan(audio, intent, fps=30, transcript=None, words=None):
     return {"status":"PLAN_ONLY", "recipe":RECIPES[intent], "audio":a, "fps":fps,
             "minimum_frames_for_untrimmed_source":math.ceil(a["duration_seconds"]*fps),
             "alignment":alignment,"warnings":warnings,"next":"Listen, verify exact transcript and word landmarks; define scenes, not just starters; use tools/desk.cjs where compatible.",
-            "creative_approval":"PENDING","publication_authorized":False,"external_calls":False}
+            "creative_approval":"PENDING","publication_authorized":False,"external_calls":False,
+            "short_direction":{"version":"1.1","required_for_new_shorts":True,"initialize":"python3 tools/direct_short.py init private/direction.json","validate":"python3 tools/direct_short.py plan private/direction.json","standard":"portable/ACTION-LED-DIRECTION.md","status":"NOT_RUN"}}
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("action",choices=["list","plan"])
